@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hesap Makinesi</string>
+
+    <!-- Core UI & Accessibility -->
+    <string name="cd_history">Geçmiş</string>
+    <string name="cd_history_paused">Geçmiş (Duraklatıldı)</string>
+    <string name="cd_toggle_scientific">Bilimsel modu aç/kapat</string>
+    <string name="cd_manage_packages">Paketleri yönet</string>
+    <string name="cd_back_to_calculator">Hesap makinesine dön</string>
+    <string name="cd_all_clear">Tümünü temizle</string>
+    <string name="cd_parentheses">Parantez</string>
+    <string name="cd_percent">Yüzde</string>
+    <string name="cd_divide">Böl</string>
+    <string name="cd_multiply">Çarp</string>
+    <string name="cd_subtract">Çıkar</string>
+    <string name="cd_add">Topla</string>
+    <string name="cd_decimal">Ondalık nokta</string>
+    <string name="cd_backspace">Geri sil</string>
+    <string name="cd_equals">Eşittir</string>
+    <string name="angle_deg">DEG</string>
+    <string name="angle_rad">RAD</string>
+
+    <!-- Error messages -->
+    <string name="err_divide_by_zero">0\'a bölünemez</string>
+    <string name="err_invalid_input">Geçersiz giriş</string>
+    <string name="err_undefined">Tanımsız</string>
+    <string name="err_overflow">Taşma</string>
+    <string name="err_generic">Hata</string>
+
+    <!-- History Sheet -->
+    <string name="history_title">Geçmiş</string>
+    <string name="history_clear_all">Tümünü temizle</string>
+    <string name="history_paused_title">Geçmiş duraklatıldı</string>
+    <string name="history_save_title">Geçmişi kaydet</string>
+    <string name="history_paused_subtitle">Yeni hesaplamalar kaydedilmeyecek</string>
+    <string name="history_save_subtitle">Hesaplamaları otomatik kaydet</string>
+    <string name="history_empty_paused">Geçmiş duraklatıldı</string>
+    <string name="history_empty">Henüz hesaplama yok</string>
+
+    <!-- Packages Screen -->
+    <string name="packages_title">Paketler</string>
+    <string name="packages_subtitle">Özellik paketlerini yükleyerek, kaldırarak, etkinleştirerek veya devre dışı bırakarak hesap makinenizi özelleştirin.</string>
+    <string name="packages_filter_all">Tümü</string>
+    <string name="packages_installed_header">Yüklü (%1$d)</string>
+    <string name="packages_available_header">Kullanılabilir (%1$d)</string>
+    <string name="packages_install">Yükle</string>
+    <string name="packages_uninstall">Kaldır</string>
+    <string name="packages_preview_module">Modülü önizle</string>
+    <string name="use_result_in_calculator">Sonucu hesap makinesinde kullan</string>
+
+    <!-- Package Categories -->
+    <string name="cat_conversions">Dönüştürmeler</string>
+    <string name="cat_finance">Finans</string>
+    <string name="cat_math">Matematik ve STEM</string>
+    <string name="cat_developer">Geliştirici</string>
+    <string name="cat_everyday">Günlük</string>
+    <string name="cat_input">Akıllı giriş</string>
+
+    <!-- Package Names & Descriptions (23 Packages) -->
+    <string name="pkg_converter_name">Birim ve döviz dönüştürücü</string>
+    <string name="pkg_converter_desc">Döviz, uzunluk, kütle, sıcaklık, alan, hacim ve hız dönüştürün.</string>
+
+    <string name="pkg_investing_name">Yatırım hesaplayıcı</string>
+    <string name="pkg_investing_desc">Portföy büyümesi (enflasyon, ücretler ve vergiler), ROI/CAGR ve temettü geliri.</string>
+
+    <string name="pkg_loan_name">Kredi ve ipotek hesaplayıcı</string>
+    <string name="pkg_loan_desc">Aylık taksitleri, toplam faizi ve amortismanı hesaplayın.</string>
+
+    <string name="pkg_tip_name">Bahşiş ve hesap bölme</string>
+    <string name="pkg_tip_desc">Hızlı bahşiş oranları, vergi seçenekleri ve kişi başı hesap bölme.</string>
+
+    <string name="pkg_discount_name">İndirim ve KDV / satış vergisi</string>
+    <string name="pkg_discount_desc">Yüzde indirimleri, orijinal fiyatları ve KDV/satış vergisini hesaplayın.</string>
+
+    <string name="pkg_compound_name">Bileşik faiz ve birikim</string>
+    <string name="pkg_compound_desc">Düzenli yatırımlar ve bileşik getiri ile gelecek değeri öngörün.</string>
+
+    <string name="pkg_datetime_name">Tarih ve saat hesaplayıcı</string>
+    <string name="pkg_datetime_desc">Tarihler arası gün sayısı, süre ekleme/çıkarma ve haftanın günleri.</string>
+
+    <string name="pkg_fuel_name">Yakıt ve yolculuk maliyeti</string>
+    <string name="pkg_fuel_desc">Yakıt tüketimini (L/100km veya MPG) tahmin edin ve yol masrafını bölün.</string>
+
+    <string name="pkg_health_name">Sağlık ve fitness</string>
+    <string name="pkg_health_desc">VKİ, BMR / günlük kalori (TDEE) ve koşu temposu hesaplayıcı.</string>
+
+    <string name="pkg_geometry_name">Geometri hesaplamaları</string>
+    <string name="pkg_geometry_desc">2B ve 3B şekiller için alan, çevre ve hacim hesaplayın.</string>
+
+    <string name="pkg_graphing_name">Grafik hesap makinesi</string>
+    <string name="pkg_graphing_desc">y = f(x) fonksiyonlarını yakınlaştırma, kaydırma ve izleme ile etkileşimli çizin.</string>
+
+    <string name="pkg_equations_name">Denklem çözücü</string>
+    <string name="pkg_equations_desc">Doğrusal, ikinci dereceden ve 2×2 denklem sistemlerini çözün.</string>
+
+    <string name="pkg_matrix_name">Matris ve vektör işlemleri</string>
+    <string name="pkg_matrix_desc">Determinant, ters, transpoz, skaler/vektörel çarpım ve çarpma.</string>
+
+    <string name="pkg_stats_name">İstatistik ve olasılık</string>
+    <string name="pkg_stats_desc">Ortalama, medyan, standart sapma, varyans, nPr, nCr ve binom.</string>
+
+    <string name="pkg_fractions_name">Kesir ve oran hesaplayıcı</string>
+    <string name="pkg_fractions_desc">Tam kesir aritmetiği, ondalık dönüşümü ve oran ölçeklendirme.</string>
+
+    <string name="pkg_constants_name">Sabitler ve formül kütüphanesi</string>
+    <string name="pkg_constants_desc">Aranabilir fizik/matematik sabitleri ve hızlı doldurulan formüller.</string>
+
+    <string name="pkg_programmer_name">Programcı modu</string>
+    <string name="pkg_programmer_desc">HEX/DEC/OCT/BIN dönüşümü, bit düzeyinde işlemler ve bit genişlikleri.</string>
+
+    <string name="pkg_data_name">Veri boyutu ve bant genişliği</string>
+    <string name="pkg_data_desc">B/KB/MB/GB/TB (SI ve ikili) dönüştürün ve aktarım süresini hesaplayın.</string>
+
+    <string name="pkg_color_name">Renk ve en-boy oranı</string>
+    <string name="pkg_color_desc">HEX/RGB/HSL dönüşümü, WCAG kontrast denetleyici ve en-boy oranı.</string>
+
+    <string name="pkg_electronics_name">Elektronik (Ohm Yasası)</string>
+    <string name="pkg_electronics_desc">Gerilim, akım, direnç, güç çözücü ve direnç renk bantları.</string>
+
+    <string name="pkg_photoscan_name">Fotoğraf tarama</string>
+    <string name="pkg_photoscan_desc">Basılı matematik denklemlerini kamerayla veya galeriden tarayın.</string>
+
+    <string name="pkg_voice_name">Sesli giriş</string>
+    <string name="pkg_voice_desc">Hesaplamaları sesli söyleyin ve sonuçları dinleyin.</string>
+
+    <string name="pkg_notepad_name">Not defteri / şerit hesap makinesi</string>
+    <string name="pkg_notepad_desc">Etiketli, değişkenli ve canlı toplamlı çok satırlı hesaplamalar.</string>
+
+    <!-- Converter Package -->
+    <string name="conv_cat_currency">Döviz</string>
+    <string name="conv_cat_length">Uzunluk</string>
+    <string name="conv_cat_mass">Kütle</string>
+    <string name="conv_cat_temp">Sıcaklık</string>
+    <string name="conv_cat_area">Alan</string>
+    <string name="conv_cat_volume">Hacim</string>
+    <string name="conv_cat_speed">Hız</string>
+    <string name="conv_amount">Tutar (%1$s)</string>
+    <string name="conv_from">Kaynak</string>
+    <string name="conv_to">Hedef</string>
+    <string name="conv_swap_units">Birimleri değiştir</string>
+    <string name="conv_offline_rates">Çevrimdışı referans kurlar</string>
+    <string name="conv_synced_rates">Eşitlenen kurlar: %1$s</string>
+    <string name="conv_sync_failed">Eşitleme başarısız. Bağlantıyı kontrol edin.</string>
+    <string name="conv_sync_rates">Kurları eşitle</string>
+    <string name="conv_syncing">Eşitleniyor…</string>
+</resources>

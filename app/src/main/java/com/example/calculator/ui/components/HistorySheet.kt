@@ -27,8 +27,10 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import com.example.calculator.R
 import com.example.calculator.domain.HistoryEntry
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -62,14 +64,14 @@ fun HistoryBottomSheet(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Text(
-                    text = "History",
+                    text = stringResource(R.string.history_title),
                     style = MaterialTheme.typography.titleLarge,
                     color = MaterialTheme.colorScheme.onSurface
                 )
                 if (history.isNotEmpty()) {
                     TextButton(onClick = onClearHistory) {
                         Text(
-                            text = "Clear all",
+                            text = stringResource(R.string.history_clear_all),
                             color = MaterialTheme.colorScheme.error
                         )
                     }
@@ -97,7 +99,9 @@ fun HistoryBottomSheet(
                 ) {
                     Column(modifier = Modifier.weight(1f)) {
                         Text(
-                            text = if (isHistoryPaused) "History paused" else "Save history",
+                            text = stringResource(
+                                if (isHistoryPaused) R.string.history_paused_title else R.string.history_save_title
+                            ),
                             style = MaterialTheme.typography.titleSmall,
                             color = if (isHistoryPaused) {
                                 MaterialTheme.colorScheme.onTertiaryContainer
@@ -106,11 +110,9 @@ fun HistoryBottomSheet(
                             }
                         )
                         Text(
-                            text = if (isHistoryPaused) {
-                                "New calculations won't be recorded"
-                            } else {
-                                "Automatically record calculations"
-                            },
+                            text = stringResource(
+                                if (isHistoryPaused) R.string.history_paused_subtitle else R.string.history_save_subtitle
+                            ),
                             style = MaterialTheme.typography.bodySmall,
                             color = if (isHistoryPaused) {
                                 MaterialTheme.colorScheme.onTertiaryContainer.copy(alpha = 0.8f)
@@ -137,11 +139,9 @@ fun HistoryBottomSheet(
                     contentAlignment = Alignment.Center
                 ) {
                     Text(
-                        text = if (isHistoryPaused) {
-                            "History is paused"
-                        } else {
-                            "No calculations yet"
-                        },
+                        text = stringResource(
+                            if (isHistoryPaused) R.string.history_empty_paused else R.string.history_empty
+                        ),
                         style = MaterialTheme.typography.bodyLarge,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )

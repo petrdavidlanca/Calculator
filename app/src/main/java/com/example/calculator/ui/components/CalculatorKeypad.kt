@@ -25,18 +25,22 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.annotation.StringRes
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
+import com.example.calculator.R
 import com.example.calculator.domain.CalculatorAction
 import com.example.calculator.domain.CalculatorOperation
 import com.example.calculator.domain.ScientificConstant
 import com.example.calculator.domain.ScientificFunction
 import com.example.calculator.packages.CalculatorPackage
+import com.example.calculator.packages.localizedName
 
 private data class KeypadSpec(
     val symbol: String,
-    val contentDescription: String = symbol,
+    @StringRes val contentDescriptionRes: Int? = null,
     val action: CalculatorAction,
     val baseRole: CalculatorButtonRole
 )
@@ -70,34 +74,34 @@ private val scientificKeyRows: List<List<ScientificKeySpec>> = listOf(
 
 private val standardKeyRows: List<List<KeypadSpec>> = listOf(
     listOf(
-        KeypadSpec("AC", "All Clear", CalculatorAction.Clear, CalculatorButtonRole.Clear),
-        KeypadSpec("( )", "Parentheses", CalculatorAction.Parenthesis, CalculatorButtonRole.Operator),
-        KeypadSpec("%", "Percent", CalculatorAction.Percent, CalculatorButtonRole.Operator),
-        KeypadSpec("÷", "Divide", CalculatorAction.Operation(CalculatorOperation.Divide), CalculatorButtonRole.Operator)
+        KeypadSpec("AC", R.string.cd_all_clear, CalculatorAction.Clear, CalculatorButtonRole.Clear),
+        KeypadSpec("( )", R.string.cd_parentheses, CalculatorAction.Parenthesis, CalculatorButtonRole.Operator),
+        KeypadSpec("%", R.string.cd_percent, CalculatorAction.Percent, CalculatorButtonRole.Operator),
+        KeypadSpec("÷", R.string.cd_divide, CalculatorAction.Operation(CalculatorOperation.Divide), CalculatorButtonRole.Operator)
     ),
     listOf(
         KeypadSpec("7", action = CalculatorAction.Number(7), baseRole = CalculatorButtonRole.Number),
         KeypadSpec("8", action = CalculatorAction.Number(8), baseRole = CalculatorButtonRole.Number),
         KeypadSpec("9", action = CalculatorAction.Number(9), baseRole = CalculatorButtonRole.Number),
-        KeypadSpec("×", "Multiply", CalculatorAction.Operation(CalculatorOperation.Multiply), CalculatorButtonRole.Operator)
+        KeypadSpec("×", R.string.cd_multiply, CalculatorAction.Operation(CalculatorOperation.Multiply), CalculatorButtonRole.Operator)
     ),
     listOf(
         KeypadSpec("4", action = CalculatorAction.Number(4), baseRole = CalculatorButtonRole.Number),
         KeypadSpec("5", action = CalculatorAction.Number(5), baseRole = CalculatorButtonRole.Number),
         KeypadSpec("6", action = CalculatorAction.Number(6), baseRole = CalculatorButtonRole.Number),
-        KeypadSpec("−", "Subtract", CalculatorAction.Operation(CalculatorOperation.Subtract), CalculatorButtonRole.Operator)
+        KeypadSpec("−", R.string.cd_subtract, CalculatorAction.Operation(CalculatorOperation.Subtract), CalculatorButtonRole.Operator)
     ),
     listOf(
         KeypadSpec("1", action = CalculatorAction.Number(1), baseRole = CalculatorButtonRole.Number),
         KeypadSpec("2", action = CalculatorAction.Number(2), baseRole = CalculatorButtonRole.Number),
         KeypadSpec("3", action = CalculatorAction.Number(3), baseRole = CalculatorButtonRole.Number),
-        KeypadSpec("+", "Add", CalculatorAction.Operation(CalculatorOperation.Add), CalculatorButtonRole.Operator)
+        KeypadSpec("+", R.string.cd_add, CalculatorAction.Operation(CalculatorOperation.Add), CalculatorButtonRole.Operator)
     ),
     listOf(
         KeypadSpec("0", action = CalculatorAction.Number(0), baseRole = CalculatorButtonRole.Number),
-        KeypadSpec(".", "Decimal Point", CalculatorAction.Decimal, CalculatorButtonRole.Number),
-        KeypadSpec("⌫", "Backspace", CalculatorAction.Delete, CalculatorButtonRole.Number),
-        KeypadSpec("=", "Equals", CalculatorAction.Calculate, CalculatorButtonRole.Equals)
+        KeypadSpec(".", R.string.cd_decimal, CalculatorAction.Decimal, CalculatorButtonRole.Number),
+        KeypadSpec("⌫", R.string.cd_backspace, CalculatorAction.Delete, CalculatorButtonRole.Number),
+        KeypadSpec("=", R.string.cd_equals, CalculatorAction.Calculate, CalculatorButtonRole.Equals)
     )
 )
 
@@ -193,7 +197,7 @@ fun CalculatorKeypadArea(
                             row.forEach { key ->
                                 CalculatorButton(
                                     symbol = key.symbol,
-                                    contentDescription = key.contentDescription,
+                                    contentDescription = key.contentDescriptionRes?.let { stringResource(it) } ?: key.symbol,
                                     role = key.baseRole,
                                     modifier = Modifier
                                         .weight(1f)
@@ -243,7 +247,7 @@ private fun CalculatorToolbar(
             ) {
                 Icon(
                     imageVector = CalculatorIcons.Science,
-                    contentDescription = "Toggle Scientific Mode"
+                    contentDescription = stringResource(R.string.cd_toggle_scientific)
                 )
             }
 
@@ -251,7 +255,9 @@ private fun CalculatorToolbar(
                 FilterChip(
                     selected = !isDegreeMode,
                     onClick = onToggleAngleUnit,
-                    label = { Text(if (isDegreeMode) "DEG" else "RAD") }
+                    label = {
+                        Text(stringResource(if (isDegreeMode) R.string.angle_deg else R.string.angle_rad))
+                    }
                 )
             }
         }
@@ -279,7 +285,7 @@ private fun CalculatorToolbar(
                     ) {
                         Icon(
                             imageVector = pkg.icon,
-                            contentDescription = pkg.name
+                            contentDescription = pkg.localizedName()
                         )
                     }
                 }
@@ -288,7 +294,7 @@ private fun CalculatorToolbar(
             IconButton(onClick = onOpenPackages) {
                 Icon(
                     imageVector = CalculatorIcons.Extension,
-                    contentDescription = "Manage Packages",
+                    contentDescription = stringResource(R.string.cd_manage_packages),
                     tint = MaterialTheme.colorScheme.onSurfaceVariant
                 )
             }

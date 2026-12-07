@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">الآلة الحاسبة</string>
+
+    <!-- Core UI & Accessibility -->
+    <string name="cd_history">السجل</string>
+    <string name="cd_history_paused">السجل (متوقف مؤقتاً)</string>
+    <string name="cd_toggle_scientific">تبديل الوضع العلمي</string>
+    <string name="cd_manage_packages">إدارة الحزم</string>
+    <string name="cd_back_to_calculator">العودة إلى الآلة الحاسبة</string>
+    <string name="cd_all_clear">مسح الكل</string>
+    <string name="cd_parentheses">أقواس</string>
+    <string name="cd_percent">نسبة مئوية</string>
+    <string name="cd_divide">قسمة</string>
+    <string name="cd_multiply">ضرب</string>
+    <string name="cd_subtract">طرح</string>
+    <string name="cd_add">جمع</string>
+    <string name="cd_decimal">فاصلة عشرية</string>
+    <string name="cd_backspace">حذف حرف</string>
+    <string name="cd_equals">يساوي</string>
+    <string name="angle_deg">DEG</string>
+    <string name="angle_rad">RAD</string>
+
+    <!-- Error messages -->
+    <string name="err_divide_by_zero">لا يمكن القسمة على 0</string>
+    <string name="err_invalid_input">إدخال غير صالح</string>
+    <string name="err_undefined">غير معرّف</string>
+    <string name="err_overflow">تجاوز الحد</string>
+    <string name="err_generic">خطأ</string>
+
+    <!-- History Sheet -->
+    <string name="history_title">السجل</string>
+    <string name="history_clear_all">مسح الكل</string>
+    <string name="history_paused_title">السجل متوقف مؤقتاً</string>
+    <string name="history_save_title">حفظ السجل</string>
+    <string name="history_paused_subtitle">لن يتم تسجيل الحسابات الجديدة</string>
+    <string name="history_save_subtitle">تسجيل الحسابات تلقائياً</string>
+    <string name="history_empty_paused">السجل متوقف مؤقتاً</string>
+    <string name="history_empty">لا توجد عمليات حسابية بعد</string>
+
+    <!-- Packages Screen -->
+    <string name="packages_title">الحزم</string>
+    <string name="packages_subtitle">خصّص الآلة الحاسبة عبر تثبيت حزم الميزات أو إزالتها أو تفعيلها أو تعطيلها.</string>
+    <string name="packages_filter_all">الكل</string>
+    <string name="packages_installed_header">المثبّتة (%1$d)</string>
+    <string name="packages_available_header">المتاحة (%1$d)</string>
+    <string name="packages_install">تثبيت</string>
+    <string name="packages_uninstall">إزالة</string>
+    <string name="packages_preview_module">معاينة الوحدة</string>
+    <string name="use_result_in_calculator">استخدام النتيجة في الآلة الحاسبة</string>
+
+    <!-- Package Categories -->
+    <string name="cat_conversions">التحويلات</string>
+    <string name="cat_finance">المالية</string>
+    <string name="cat_math">الرياضيات والعلوم</string>
+    <string name="cat_developer">المطوّرون</string>
+    <string name="cat_everyday">يومي</string>
+    <string name="cat_input">إدخال ذكي</string>
+
+    <!-- Package Names & Descriptions (23 Packages) -->
+    <string name="pkg_converter_name">تحويل الوحدات والعملات</string>
+    <string name="pkg_converter_desc">حوّل العملات والطول والكتلة والحرارة والمساحة والحجم والسرعة.</string>
+
+    <string name="pkg_investing_name">حاسبة الاستثمار</string>
+    <string name="pkg_investing_desc">نمو المحفظة (التضخم والرسوم والضرائب)، العائد ROI/CAGR، ودخل التوزيعات.</string>
+
+    <string name="pkg_loan_name">حاسبة القروض والرهن العقاري</string>
+    <string name="pkg_loan_desc">احسب الأقساط الشهرية وإجمالي الفائدة وجدول السداد.</string>
+
+    <string name="pkg_tip_name">الإكرامية وتقسيم الفاتورة</string>
+    <string name="pkg_tip_desc">نسب إكرامية سريعة وخيارات الضريبة وتقسيم الفاتورة على الأشخاص.</string>
+
+    <string name="pkg_discount_name">الخصم وضريبة القيمة المضافة</string>
+    <string name="pkg_discount_desc">احسب نسب الخصم والأسعار الأصلية وضريبة القيمة المضافة/المبيعات.</string>
+
+    <string name="pkg_compound_name">الفائدة المركبة والادخار</string>
+    <string name="pkg_compound_desc">توقّع القيمة المستقبلية مع الإيداعات المنتظمة والفائدة المركبة.</string>
+
+    <string name="pkg_datetime_name">حاسبة التاريخ والوقت</string>
+    <string name="pkg_datetime_desc">الأيام بين تاريخين، جمع أو طرح المدد، وأيام الأسبوع.</string>
+
+    <string name="pkg_fuel_name">الوقود وتكلفة الرحلة</string>
+    <string name="pkg_fuel_desc">قدّر استهلاك الوقود (لتر/100 كم أو MPG) وقسّم تكاليف الرحلة.</string>
+
+    <string name="pkg_health_name">الصحة واللياقة</string>
+    <string name="pkg_health_desc">مؤشر كتلة الجسم BMI والسعرات اليومية (BMR/TDEE) ووتيرة الجري.</string>
+
+    <string name="pkg_geometry_name">حسابات الهندسة</string>
+    <string name="pkg_geometry_desc">احسب المساحة والمحيط والحجم للأشكال ثنائية وثلاثية الأبعاد.</string>
+
+    <string name="pkg_graphing_name">الآلة الحاسبة البيانية</string>
+    <string name="pkg_graphing_desc">ارسم دوال y = f(x) بشكل تفاعلي مع التكبير والتحريك والتتبع.</string>
+
+    <string name="pkg_equations_name">حل المعادلات</string>
+    <string name="pkg_equations_desc">حل المعادلات الخطية والتربيعية وأنظمة المعادلات 2×2.</string>
+
+    <string name="pkg_matrix_name">المصفوفات والمتجهات</string>
+    <string name="pkg_matrix_desc">المحدد والمعكوس والمنقول والضرب القياسي والاتجاهي وضرب المصفوفات.</string>
+
+    <string name="pkg_stats_name">الإحصاء والاحتمالات</string>
+    <string name="pkg_stats_desc">المتوسط والوسيط والانحراف المعياري والتباين وnPr وnCr وثنائي الحدين.</string>
+
+    <string name="pkg_fractions_name">حاسبة الكسور والنسب</string>
+    <string name="pkg_fractions_desc">حساب الكسور الدقيق والتحويل العشري ومقياس النسب.</string>
+
+    <string name="pkg_constants_name">مكتبة الثوابت والصيغ</string>
+    <string name="pkg_constants_desc">ثوابت فيزيائية ورياضية قابلة للبحث وصيغ تعبئة سريعة.</string>
+
+    <string name="pkg_programmer_name">وضع المبرمج</string>
+    <string name="pkg_programmer_desc">التحويل بين HEX/DEC/OCT/BIN والعمليات البتية وعرض البتات.</string>
+
+    <string name="pkg_data_name">حجم البيانات وعرض النطاق</string>
+    <string name="pkg_data_desc">تحويل B/KB/MB/GB/TB (عشري وثنائي) وتقدير وقت النقل.</string>
+
+    <string name="pkg_color_name">الألوان ونسبة العرض إلى الارتفاع</string>
+    <string name="pkg_color_desc">تحويل HEX/RGB/HSL وفاحص تباين WCAG ونسبة الأبعاد.</string>
+
+    <string name="pkg_electronics_name">الإلكترونيات (قانون أوم)</string>
+    <string name="pkg_electronics_desc">الجهد والتيار والمقاومة والقدرة ورموز ألوان المقاومات.</string>
+
+    <string name="pkg_photoscan_name">المسح بالكاميرا</string>
+    <string name="pkg_photoscan_desc">امسح المعادلات الرياضية المطبوعة بالكاميرا أو من المعرض.</string>
+
+    <string name="pkg_voice_name">الإدخال الصوتي</string>
+    <string name="pkg_voice_desc">انطق العمليات الحسابية بصوت عالٍ واستمع إلى النتائج.</string>
+
+    <string name="pkg_notepad_name">المفكرة / الحاسبة الشريطية</string>
+    <string name="pkg_notepad_desc">حسابات متعددة الأسطر مع تسميات ومتغيرات ومجاميع فورية.</string>
+
+    <!-- Converter Package -->
+    <string name="conv_cat_currency">العملة</string>
+    <string name="conv_cat_length">الطول</string>
+    <string name="conv_cat_mass">الكتلة</string>
+    <string name="conv_cat_temp">الحرارة</string>
+    <string name="conv_cat_area">المساحة</string>
+    <string name="conv_cat_volume">الحجم</string>
+    <string name="conv_cat_speed">السرعة</string>
+    <string name="conv_amount">القيمة (%1$s)</string>
+    <string name="conv_from">من</string>
+    <string name="conv_to">إلى</string>
+    <string name="conv_swap_units">تبديل الوحدات</string>
+    <string name="conv_offline_rates">أسعار مرجعية دون اتصال</string>
+    <string name="conv_synced_rates">أسعار محدّثة: %1$s</string>
+    <string name="conv_sync_failed">فشلت المزامنة. تحقق من الاتصال.</string>
+    <string name="conv_sync_rates">مزامنة الأسعار</string>
+    <string name="conv_syncing">جارٍ المزامنة…</string>
+</resources>

@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">计算器</string>
+
+    <!-- Core UI & Accessibility -->
+    <string name="cd_history">历史记录</string>
+    <string name="cd_history_paused">历史记录（已暂停）</string>
+    <string name="cd_toggle_scientific">切换科学计算模式</string>
+    <string name="cd_manage_packages">管理扩展包</string>
+    <string name="cd_back_to_calculator">返回计算器</string>
+    <string name="cd_all_clear">全部清除</string>
+    <string name="cd_parentheses">括号</string>
+    <string name="cd_percent">百分比</string>
+    <string name="cd_divide">除以</string>
+    <string name="cd_multiply">乘以</string>
+    <string name="cd_subtract">减去</string>
+    <string name="cd_add">加上</string>
+    <string name="cd_decimal">小数点</string>
+    <string name="cd_backspace">退格</string>
+    <string name="cd_equals">等于</string>
+    <string name="angle_deg">DEG</string>
+    <string name="angle_rad">RAD</string>
+
+    <!-- Error messages -->
+    <string name="err_divide_by_zero">不能除以 0</string>
+    <string name="err_invalid_input">输入无效</string>
+    <string name="err_undefined">未定义</string>
+    <string name="err_overflow">数值溢出</string>
+    <string name="err_generic">错误</string>
+
+    <!-- History Sheet -->
+    <string name="history_title">历史记录</string>
+    <string name="history_clear_all">全部清除</string>
+    <string name="history_paused_title">历史记录已暂停</string>
+    <string name="history_save_title">保存历史记录</string>
+    <string name="history_paused_subtitle">新的计算将不会被记录</string>
+    <string name="history_save_subtitle">自动记录计算历史</string>
+    <string name="history_empty_paused">历史记录已暂停</string>
+    <string name="history_empty">暂无计算记录</string>
+
+    <!-- Packages Screen -->
+    <string name="packages_title">扩展包</string>
+    <string name="packages_subtitle">通过安装、卸载、启用或禁用功能扩展包来自定义您的计算器。</string>
+    <string name="packages_filter_all">全部</string>
+    <string name="packages_installed_header">已安装 (%1$d)</string>
+    <string name="packages_available_header">可用 (%1$d)</string>
+    <string name="packages_install">安装</string>
+    <string name="packages_uninstall">卸载</string>
+    <string name="packages_preview_module">预览模块</string>
+    <string name="use_result_in_calculator">在计算器中使用结果</string>
+
+    <!-- Package Categories -->
+    <string name="cat_conversions">单位换算</string>
+    <string name="cat_finance">金融理财</string>
+    <string name="cat_math">数学与理工</string>
+    <string name="cat_developer">开发者</string>
+    <string name="cat_everyday">日常工具</string>
+    <string name="cat_input">智能输入</string>
+
+    <!-- Package Names & Descriptions (23 Packages) -->
+    <string name="pkg_converter_name">单位与汇率换算</string>
+    <string name="pkg_converter_desc">换算货币汇率、长度、质量、温度、面积、体积与速度。</string>
+
+    <string name="pkg_investing_name">投资计算器</string>
+    <string name="pkg_investing_desc">投资组合增长（含通胀、费用与税费）、ROI/CAGR 及股息收益。</string>
+
+    <string name="pkg_loan_name">贷款与房贷计算器</string>
+    <string name="pkg_loan_desc">计算月供、总利息和摊销还款计划。</string>
+
+    <string name="pkg_tip_name">小费与账单分摊</string>
+    <string name="pkg_tip_desc">快速选择小费比例、税费选项及人均分摊账单。</string>
+
+    <string name="pkg_discount_name">折扣与增值税 / 消费税</string>
+    <string name="pkg_discount_desc">计算百分比折扣、原价以及增值税/消费税。</string>
+
+    <string name="pkg_compound_name">复利与储蓄</string>
+    <string name="pkg_compound_desc">结合定期定额存款与复利周期预测未来收益。</string>
+
+    <string name="pkg_datetime_name">日期与时间计算器</string>
+    <string name="pkg_datetime_desc">计算日期间隔天数、增减时长以及星期查询。</string>
+
+    <string name="pkg_fuel_name">油耗与出行费用</string>
+    <string name="pkg_fuel_desc">估算油耗（升/百公里或 MPG）并分摊行程费用。</string>
+
+    <string name="pkg_health_name">健康与健身</string>
+    <string name="pkg_health_desc">BMI、基础代谢/每日热量消耗（TDEE）与跑步配速计算。</string>
+
+    <string name="pkg_geometry_name">几何计算</string>
+    <string name="pkg_geometry_desc">计算平面图形与立体图形的面积、周长和体积。</string>
+
+    <string name="pkg_graphing_name">函数绘图计算器</string>
+    <string name="pkg_graphing_desc">交互式绘制 y = f(x) 图像，支持缩放、平移与坐标追踪。</string>
+
+    <string name="pkg_equations_name">方程求解器</string>
+    <string name="pkg_equations_desc">求解一元一次、一元二次方程及二元一次方程组。</string>
+
+    <string name="pkg_matrix_name">矩阵与向量运算</string>
+    <string name="pkg_matrix_desc">行列式、逆矩阵、转置、点积/叉积及矩阵乘法。</string>
+
+    <string name="pkg_stats_name">统计与概率</string>
+    <string name="pkg_stats_desc">均值、中位数、标准差、方差、排列组合 nPr/nCr 及二项分布。</string>
+
+    <string name="pkg_fractions_name">分数与比例计算器</string>
+    <string name="pkg_fractions_desc">精确分数运算、小数互转以及比例缩放。</string>
+
+    <string name="pkg_constants_name">常数与公式库</string>
+    <string name="pkg_constants_desc">可搜索的物理/数学常数与快速代入公式。</string>
+
+    <string name="pkg_programmer_name">程序员模式</string>
+    <string name="pkg_programmer_desc">十六/十/八/二进制转换、按位运算及位宽切换。</string>
+
+    <string name="pkg_data_name">数据大小与带宽</string>
+    <string name="pkg_data_desc">换算 B/KB/MB/GB/TB（十进制与二进制）并估算传输时间。</string>
+
+    <string name="pkg_color_name">颜色与宽高比</string>
+    <string name="pkg_color_desc">HEX/RGB/HSL 转换、WCAG 对比度检测及屏幕比例计算。</string>
+
+    <string name="pkg_electronics_name">电子电路（欧姆定律）</string>
+    <string name="pkg_electronics_desc">电压、电流、电阻、功率求解及色环电阻识别。</string>
+
+    <string name="pkg_photoscan_name">拍照扫描</string>
+    <string name="pkg_photoscan_desc">使用相机或相册扫描印刷数学算式。</string>
+
+    <string name="pkg_voice_name">语音输入</string>
+    <string name="pkg_voice_desc">说出计算算式并听取语音播报结果。</string>
+
+    <string name="pkg_notepad_name">记事本 / 纸带计算器</string>
+    <string name="pkg_notepad_desc">支持标签、变量和实时合计的多行计算。</string>
+
+    <!-- Converter Package -->
+    <string name="conv_cat_currency">货币</string>
+    <string name="conv_cat_length">长度</string>
+    <string name="conv_cat_mass">质量</string>
+    <string name="conv_cat_temp">温度</string>
+    <string name="conv_cat_area">面积</string>
+    <string name="conv_cat_volume">体积</string>
+    <string name="conv_cat_speed">速度</string>
+    <string name="conv_amount">数值 (%1$s)</string>
+    <string name="conv_from">从</string>
+    <string name="conv_to">到</string>
+    <string name="conv_swap_units">互换单位</string>
+    <string name="conv_offline_rates">离线参考汇率</string>
+    <string name="conv_synced_rates">已同步汇率：%1$s</string>
+    <string name="conv_sync_failed">同步失败，请检查网络。</string>
+    <string name="conv_sync_rates">同步汇率</string>
+    <string name="conv_syncing">正在同步…</string>
+</resources>

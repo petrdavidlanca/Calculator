@@ -32,11 +32,13 @@ import androidx.compose.ui.graphics.TransformOrigin
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.platform.InterceptPlatformTextInput
 import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.TextRange
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.TextFieldValue
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import com.example.calculator.R
 import kotlinx.coroutines.awaitCancellation
 
 private val EmphasizedDecelerateEasing = CubicBezierEasing(0.05f, 0.7f, 0.1f, 1.0f)
@@ -111,7 +113,9 @@ fun CalculatorDisplay(
                 IconButton(onClick = onOpenHistory) {
                     Icon(
                         imageVector = CalculatorIcons.History,
-                        contentDescription = if (isHistoryPaused) "History (Paused)" else "History",
+                        contentDescription = stringResource(
+                            if (isHistoryPaused) R.string.cd_history_paused else R.string.cd_history
+                        ),
                         tint = if (isHistoryPaused) {
                             MaterialTheme.colorScheme.outline
                         } else {
@@ -221,7 +225,7 @@ fun CalculatorDisplay(
                 ) {
                     when {
                         errorMessage != null -> Text(
-                            text = errorMessage,
+                            text = localizedCalculatorError(errorMessage),
                             style = MaterialTheme.typography.titleMedium,
                             color = MaterialTheme.colorScheme.error,
                             textAlign = TextAlign.End,
@@ -246,4 +250,13 @@ fun CalculatorDisplay(
             }
         }
     }
+}
+
+@Composable
+private fun localizedCalculatorError(raw: String): String = when (raw) {
+    "Cannot divide by 0" -> stringResource(R.string.err_divide_by_zero)
+    "Invalid input", "Invalid factorial input" -> stringResource(R.string.err_invalid_input)
+    "Undefined", "Undefined or overflow" -> stringResource(R.string.err_undefined)
+    "Overflow" -> stringResource(R.string.err_overflow)
+    else -> stringResource(R.string.err_generic)
 }

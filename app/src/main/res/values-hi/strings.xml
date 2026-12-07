@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">कैलकुलेटर</string>
+
+    <!-- Core UI & Accessibility -->
+    <string name="cd_history">इतिहास</string>
+    <string name="cd_history_paused">इतिहास (रोका गया)</string>
+    <string name="cd_toggle_scientific">वैज्ञानिक मोड टॉगल करें</string>
+    <string name="cd_manage_packages">पैकेज प्रबंधित करें</string>
+    <string name="cd_back_to_calculator">कैलकुलेटर पर वापस जाएँ</string>
+    <string name="cd_all_clear">सभी साफ़ करें</string>
+    <string name="cd_parentheses">कोष्ठक</string>
+    <string name="cd_percent">प्रतिशत</string>
+    <string name="cd_divide">भाग</string>
+    <string name="cd_multiply">गुणा</string>
+    <string name="cd_subtract">घटाएँ</string>
+    <string name="cd_add">जोड़ें</string>
+    <string name="cd_decimal">दशमलव बिंदु</string>
+    <string name="cd_backspace">बैकस्पेस</string>
+    <string name="cd_equals">बराबर</string>
+    <string name="angle_deg">DEG</string>
+    <string name="angle_rad">RAD</string>
+
+    <!-- Error messages -->
+    <string name="err_divide_by_zero">0 से भाग नहीं किया जा सकता</string>
+    <string name="err_invalid_input">अमान्य इनपुट</string>
+    <string name="err_undefined">अपरिभाषित</string>
+    <string name="err_overflow">ओवरफ़्लो</string>
+    <string name="err_generic">त्रुटि</string>
+
+    <!-- History Sheet -->
+    <string name="history_title">इतिहास</string>
+    <string name="history_clear_all">सभी साफ़ करें</string>
+    <string name="history_paused_title">इतिहास रोका गया</string>
+    <string name="history_save_title">इतिहास सहेजें</string>
+    <string name="history_paused_subtitle">नई गणनाएँ रिकॉर्ड नहीं की जाएँगी</string>
+    <string name="history_save_subtitle">गणनाएँ अपने आप रिकॉर्ड करें</string>
+    <string name="history_empty_paused">इतिहास रुका हुआ है</string>
+    <string name="history_empty">अभी तक कोई गणना नहीं</string>
+
+    <!-- Packages Screen -->
+    <string name="packages_title">पैकेज</string>
+    <string name="packages_subtitle">फ़ीचर पैकेज इंस्टॉल, अनइंस्टॉल, सक्षम या अक्षम करके अपने कैलकुलेटर को अनुकूलित करें।</string>
+    <string name="packages_filter_all">सभी</string>
+    <string name="packages_installed_header">इंस्टॉल किए गए (%1$d)</string>
+    <string name="packages_available_header">उपलब्ध (%1$d)</string>
+    <string name="packages_install">इंस्टॉल करें</string>
+    <string name="packages_uninstall">अनइंस्टॉल करें</string>
+    <string name="packages_preview_module">मॉड्यूल पूर्वावलोकन</string>
+    <string name="use_result_in_calculator">कैलकुलेटर में परिणाम उपयोग करें</string>
+
+    <!-- Package Categories -->
+    <string name="cat_conversions">रूपांतरण</string>
+    <string name="cat_finance">वित्त</string>
+    <string name="cat_math">गणित और STEM</string>
+    <string name="cat_developer">डेवलपर</string>
+    <string name="cat_everyday">दैनिक</string>
+    <string name="cat_input">स्मार्ट इनपुट</string>
+
+    <!-- Package Names & Descriptions (23 Packages) -->
+    <string name="pkg_converter_name">इकाई और मुद्रा रूपांतरण</string>
+    <string name="pkg_converter_desc">मुद्रा, लंबाई, द्रव्यमान, तापमान, क्षेत्रफल, आयतन और गति बदलें।</string>
+
+    <string name="pkg_investing_name">निवेश कैलकुलेटर</string>
+    <string name="pkg_investing_desc">पोर्टफ़ोलियो वृद्धि (मुद्रास्फीति, शुल्क और कर), ROI/CAGR और लाभांश आय।</string>
+
+    <string name="pkg_loan_name">ऋण और बंधक कैलकुलेटर</string>
+    <string name="pkg_loan_desc">मासिक किस्त (EMI), कुल ब्याज और भुगतान अनुसूची की गणना करें।</string>
+
+    <string name="pkg_tip_name">टिप और बिल विभाजन</string>
+    <string name="pkg_tip_desc">त्वरित टिप प्रीसेट, कर विकल्प और प्रति व्यक्ति बिल विभाजन।</string>
+
+    <string name="pkg_discount_name">छूट और GST / बिक्री कर</string>
+    <string name="pkg_discount_desc">प्रतिशत छूट, मूल मूल्य और VAT/GST/बिक्री कर की गणना करें।</string>
+
+    <string name="pkg_compound_name">चक्रवृद्धि ब्याज और बचत</string>
+    <string name="pkg_compound_desc">नियमित जमा और चक्रवृद्धि के साथ भविष्य के मूल्य का अनुमान लगाएँ।</string>
+
+    <string name="pkg_datetime_name">दिनांक और समय कैलकुलेटर</string>
+    <string name="pkg_datetime_desc">दिनांकों के बीच के दिन, अवधि जोड़ना/घटाना और सप्ताह के दिन।</string>
+
+    <string name="pkg_fuel_name">ईंधन और यात्रा लागत</string>
+    <string name="pkg_fuel_desc">ईंधन खपत (L/100km या MPG) का अनुमान लगाएँ और यात्रा खर्च बाँटें।</string>
+
+    <string name="pkg_health_name">स्वास्थ्य और फ़िटनेस</string>
+    <string name="pkg_health_desc">BMI, BMR / दैनिक कैलोरी (TDEE) और दौड़ की गति कैलकुलेटर।</string>
+
+    <string name="pkg_geometry_name">ज्यामिति गणनाएँ</string>
+    <string name="pkg_geometry_desc">2D और 3D आकृतियों का क्षेत्रफल, परिमाप और आयतन निकालें।</string>
+
+    <string name="pkg_graphing_name">ग्राफ़िंग कैलकुलेटर</string>
+    <string name="pkg_graphing_desc">ज़ूम, पैन और ट्रेस के साथ y = f(x) फलन इंटरैक्टिव रूप से बनाएँ।</string>
+
+    <string name="pkg_equations_name">समीकरण समाधानकर्ता</string>
+    <string name="pkg_equations_desc">रैखिक, द्विघात और 2×2 युगपत रैखिक समीकरण हल करें।</string>
+
+    <string name="pkg_matrix_name">मैट्रिक्स और वेक्टर संचालन</string>
+    <string name="pkg_matrix_desc">सारणिक, व्युत्क्रम, परिवर्त, डॉट/क्रॉस गुणन और मैट्रिक्स गुणन।</string>
+
+    <string name="pkg_stats_name">सांख्यिकी और प्रायिकता</string>
+    <string name="pkg_stats_desc">माध्य, माध्यिका, मानक विचलन, प्रसरण, nPr, nCr और द्विपद।</string>
+
+    <string name="pkg_fractions_name">भिन्न और अनुपात कैलकुलेटर</string>
+    <string name="pkg_fractions_desc">सटीक भिन्न अंकगणित, दशमलव रूपांतरण और अनुपात स्केलिंग।</string>
+
+    <string name="pkg_constants_name">स्थिरांक और सूत्र लाइब्रेरी</string>
+    <string name="pkg_constants_desc">खोजने योग्य भौतिक/गणितीय स्थिरांक और त्वरित सूत्र।</string>
+
+    <string name="pkg_programmer_name">प्रोग्रामर मोड</string>
+    <string name="pkg_programmer_desc">HEX/DEC/OCT/BIN रूपांतरण, बिटवाइज़ ऑपरेटर और बिट चौड़ाई।</string>
+
+    <string name="pkg_data_name">डेटा आकार और बैंडविड्थ</string>
+    <string name="pkg_data_desc">B/KB/MB/GB/TB (SI और बाइनरी) बदलें और ट्रांसफ़र समय जानें।</string>
+
+    <string name="pkg_color_name">रंग और पहलू अनुपात</string>
+    <string name="pkg_color_desc">HEX/RGB/HSL रूपांतरण, WCAG कंट्रास्ट चेकर और अनुपात।</string>
+
+    <string name="pkg_electronics_name">इलेक्ट्रॉनिक्स (ओम का नियम)</string>
+    <string name="pkg_electronics_desc">वोल्टेज, करंट, प्रतिरोध, शक्ति और रेसिस्टर कलर बैंड।</string>
+
+    <string name="pkg_photoscan_name">फ़ोटो स्कैन</string>
+    <string name="pkg_photoscan_desc">कैमरे या गैलरी से मुद्रित गणितीय समीकरण स्कैन करें।</string>
+
+    <string name="pkg_voice_name">वॉइस इनपुट</string>
+    <string name="pkg_voice_desc">गणनाएँ बोलकर दर्ज करें और परिणाम सुनें।</string>
+
+    <string name="pkg_notepad_name">नोटपैड / टेप कैलकुलेटर</string>
+    <string name="pkg_notepad_desc">लेबल, चर और लाइव कुल के साथ बहु-पंक्ति गणनाएँ।</string>
+
+    <!-- Converter Package -->
+    <string name="conv_cat_currency">मुद्रा</string>
+    <string name="conv_cat_length">लंबाई</string>
+    <string name="conv_cat_mass">द्रव्यमान</string>
+    <string name="conv_cat_temp">तापमान</string>
+    <string name="conv_cat_area">क्षेत्रफल</string>
+    <string name="conv_cat_volume">आयतन</string>
+    <string name="conv_cat_speed">गति</string>
+    <string name="conv_amount">राशि (%1$s)</string>
+    <string name="conv_from">से</string>
+    <string name="conv_to">में</string>
+    <string name="conv_swap_units">इकाइयाँ बदलें</string>
+    <string name="conv_offline_rates">ऑफ़लाइन संदर्भ दरें</string>
+    <string name="conv_synced_rates">सिंक की गई दरें: %1$s</string>
+    <string name="conv_sync_failed">सिंक विफल। कनेक्शन जांचें।</string>
+    <string name="conv_sync_rates">दरें सिंक करें</string>
+    <string name="conv_syncing">सिंक हो रहा है…</string>
+</resources>

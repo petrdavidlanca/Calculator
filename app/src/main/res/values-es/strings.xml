@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calculadora</string>
+
+    <string name="cd_history">Historial</string>
+    <string name="cd_history_paused">Historial (en pausa)</string>
+    <string name="cd_toggle_scientific">Alternar modo científico</string>
+    <string name="cd_manage_packages">Administrar paquetes</string>
+    <string name="cd_back_to_calculator">Volver a la calculadora</string>
+    <string name="cd_all_clear">Borrar todo</string>
+    <string name="cd_parentheses">Paréntesis</string>
+    <string name="cd_percent">Porcentaje</string>
+    <string name="cd_divide">Dividir</string>
+    <string name="cd_multiply">Multiplicar</string>
+    <string name="cd_subtract">Restar</string>
+    <string name="cd_add">Sumar</string>
+    <string name="cd_decimal">Punto decimal</string>
+    <string name="cd_backspace">Retroceso</string>
+    <string name="cd_equals">Igual</string>
+    <string name="angle_deg">DEG</string>
+    <string name="angle_rad">RAD</string>
+
+    <string name="err_divide_by_zero">No se puede dividir por 0</string>
+    <string name="err_invalid_input">Entrada no válida</string>
+    <string name="err_undefined">Indefinido</string>
+    <string name="err_overflow">Desbordamiento</string>
+    <string name="err_generic">Error</string>
+
+    <string name="history_title">Historial</string>
+    <string name="history_clear_all">Borrar todo</string>
+    <string name="history_paused_title">Historial en pausa</string>
+    <string name="history_save_title">Guardar historial</string>
+    <string name="history_paused_subtitle">No se guardarán los nuevos cálculos</string>
+    <string name="history_save_subtitle">Registrar cálculos automáticamente</string>
+    <string name="history_empty_paused">El historial está en pausa</string>
+    <string name="history_empty">Aún no hay cálculos</string>
+
+    <string name="packages_title">Paquetes</string>
+    <string name="packages_subtitle">Personaliza tu calculadora instalando, desinstalando, activando o desactivando módulos.</string>
+    <string name="packages_filter_all">Todos</string>
+    <string name="packages_installed_header">Instalados (%1$d)</string>
+    <string name="packages_available_header">Disponibles (%1$d)</string>
+    <string name="packages_install">Instalar</string>
+    <string name="packages_uninstall">Desinstalar</string>
+    <string name="packages_preview_module">Módulo preliminar</string>
+    <string name="use_result_in_calculator">Usar resultado en la calculadora</string>
+
+    <string name="cat_conversions">Conversiones</string>
+    <string name="cat_finance">Finanzas</string>
+    <string name="cat_math">Matemáticas y STEM</string>
+    <string name="cat_developer">Desarrollador</string>
+    <string name="cat_everyday">Cotidiano</string>
+    <string name="cat_input">Entrada inteligente</string>
+
+    <string name="pkg_converter_name">Conversiones métricas y divisas</string>
+    <string name="pkg_converter_desc">Convierte divisas, longitud, masa, temperatura, área, volumen y velocidad.</string>
+    <string name="pkg_investing_name">Calculadora de inversiones</string>
+    <string name="pkg_investing_desc">Crecimiento de cartera (inflación, comisiones e impuestos), ROI/CAGR y dividendos.</string>
+    <string name="pkg_loan_name">Préstamos e hipotecas</string>
+    <string name="pkg_loan_desc">Calcula pagos mensuales, intereses totales y amortización.</string>
+    <string name="pkg_tip_name">Propinas y división de cuenta</string>
+    <string name="pkg_tip_desc">Propinas rápidas, impuestos y división por persona.</string>
+    <string name="pkg_discount_name">Descuentos e IVA</string>
+    <string name="pkg_discount_desc">Calcula descuentos porcentuales, precio original e impuestos.</string>
+    <string name="pkg_compound_name">Interés compuesto y ahorros</string>
+    <string name="pkg_compound_desc">Proyecta el valor futuro con aportes periódicos y capitalización.</string>
+    <string name="pkg_datetime_name">Calculadora de fecha y hora</string>
+    <string name="pkg_datetime_desc">Días entre fechas, sumar o restar duraciones y días laborables.</string>
+    <string name="pkg_fuel_name">Combustible y costo de viaje</string>
+    <string name="pkg_fuel_desc">Estima el consumo (L/100km o MPG) y divide costos entre pasajeros.</string>
+    <string name="pkg_health_name">Salud y fitness</string>
+    <string name="pkg_health_desc">IMC, calorías diarias (BMR/TDEE) y ritmo de carrera.</string>
+    <string name="pkg_geometry_name">Cálculos de geometría</string>
+    <string name="pkg_geometry_desc">Área, perímetro, superficie y volumen para figuras 2D y 3D.</string>
+    <string name="pkg_graphing_name">Calculadora gráfica</string>
+    <string name="pkg_graphing_desc">Grafica funciones y = f(x) con zoom, desplazamiento y rastreo.</string>
+    <string name="pkg_equations_name">Solucionador de ecuaciones</string>
+    <string name="pkg_equations_desc">Resuelve ecuaciones lineales, cuadráticas y sistemas 2×2.</string>
+    <string name="pkg_matrix_name">Matrices y vectores</string>
+    <string name="pkg_matrix_desc">Determinante, inversa, transpuesta, producto punto y cruz.</string>
+    <string name="pkg_stats_name">Estadística y probabilidad</string>
+    <string name="pkg_stats_desc">Media, mediana, desviación estándar, varianza, nPr, nCr y binomial.</string>
+    <string name="pkg_fractions_name">Fracciones y proporciones</string>
+    <string name="pkg_fractions_desc">Aritmética exacta de fracciones, conversión decimal y razones.</string>
+    <string name="pkg_constants_name">Constantes y fórmulas</string>
+    <string name="pkg_constants_desc">Constantes matemáticas y físicas con fórmulas listas para calcular.</string>
+    <string name="pkg_programmer_name">Modo programador</string>
+    <string name="pkg_programmer_desc">Conversión HEX/DEC/OCT/BIN, operadores bit a bit y anchos de bits.</string>
+    <string name="pkg_data_name">Tamaño de datos y ancho de banda</string>
+    <string name="pkg_data_desc">Convierte B/KB/MB/GB/TB (SI y binario) y estima tiempos de transferencia.</string>
+    <string name="pkg_color_name">Color y relación de aspecto</string>
+    <string name="pkg_color_desc">Conversión HEX/RGB/HSL, contraste WCAG y escalado de relación de aspecto.</string>
+    <string name="pkg_electronics_name">Electrónica (Ley de Ohm)</string>
+    <string name="pkg_electronics_desc">Voltaje, corriente, resistencia, potencia y código de resistores.</string>
+    <string name="pkg_photoscan_name">Escaneo por foto</string>
+    <string name="pkg_photoscan_desc">Escanea ecuaciones impresas con tu cámara o galería.</string>
+    <string name="pkg_voice_name">Entrada por voz</string>
+    <string name="pkg_voice_desc">Dicta cálculos en voz alta y escucha el resultado.</string>
+    <string name="pkg_notepad_name">Bloc / calculadora de cinta</string>
+    <string name="pkg_notepad_desc">Cálculos multilínea con variables y totales en vivo.</string>
+
+    <string name="conv_cat_currency">Divisas</string>
+    <string name="conv_cat_length">Longitud</string>
+    <string name="conv_cat_mass">Masa</string>
+    <string name="conv_cat_temp">Temp.</string>
+    <string name="conv_cat_area">Área</string>
+    <string name="conv_cat_volume">Volumen</string>
+    <string name="conv_cat_speed">Velocidad</string>
+    <string name="conv_amount">Cantidad (%1$s)</string>
+    <string name="conv_from">De</string>
+    <string name="conv_to">A</string>
+    <string name="conv_swap_units">Intercambiar unidades</string>
+    <string name="conv_offline_rates">Tasas de referencia sin conexión</string>
+    <string name="conv_synced_rates">Tasas sincronizadas: %1$s</string>
+    <string name="conv_sync_failed">Error de sincronización. Verifica la conexión.</string>
+    <string name="conv_sync_rates">Sincronizar tasas</string>
+    <string name="conv_syncing">Sincronizando…</string>
+</resources>

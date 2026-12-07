@@ -1,3 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Calculator</string>
+
+    <!-- Core UI & Accessibility -->
+    <string name="cd_history">History</string>
+    <string name="cd_history_paused">History (Paused)</string>
+    <string name="cd_toggle_scientific">Toggle Scientific Mode</string>
+    <string name="cd_manage_packages">Manage Packages</string>
+    <string name="cd_back_to_calculator">Back to calculator</string>
+    <string name="cd_all_clear">All Clear</string>
+    <string name="cd_parentheses">Parentheses</string>
+    <string name="cd_percent">Percent</string>
+    <string name="cd_divide">Divide</string>
+    <string name="cd_multiply">Multiply</string>
+    <string name="cd_subtract">Subtract</string>
+    <string name="cd_add">Add</string>
+    <string name="cd_decimal">Decimal Point</string>
+    <string name="cd_backspace">Backspace</string>
+    <string name="cd_equals">Equals</string>
+    <string name="angle_deg">DEG</string>
+    <string name="angle_rad">RAD</string>
+
+    <!-- Error messages -->
+    <string name="err_divide_by_zero">Cannot divide by 0</string>
+    <string name="err_invalid_input">Invalid input</string>
+    <string name="err_undefined">Undefined</string>
+    <string name="err_overflow">Overflow</string>
+    <string name="err_generic">Error</string>
+
+    <!-- History Sheet -->
+    <string name="history_title">History</string>
+    <string name="history_clear_all">Clear all</string>
+    <string name="history_paused_title">History paused</string>
+    <string name="history_save_title">Save history</string>
+    <string name="history_paused_subtitle">New calculations won\'t be recorded</string>
+    <string name="history_save_subtitle">Automatically record calculations</string>
+    <string name="history_empty_paused">History is paused</string>
+    <string name="history_empty">No calculations yet</string>
+
+    <!-- Packages Screen -->
+    <string name="packages_title">Packages</string>
+    <string name="packages_subtitle">Customize your calculator by installing, uninstalling, enabling, or disabling feature packages.</string>
+    <string name="packages_filter_all">All</string>
+    <string name="packages_installed_header">Installed (%1$d)</string>
+    <string name="packages_available_header">Available (%1$d)</string>
+    <string name="packages_install">Install</string>
+    <string name="packages_uninstall">Uninstall</string>
+    <string name="packages_preview_module">Preview module</string>
+    <string name="use_result_in_calculator">Use result in calculator</string>
+
+    <!-- Package Categories -->
+    <string name="cat_conversions">Conversions</string>
+    <string name="cat_finance">Finance</string>
+    <string name="cat_math">Math &amp; STEM</string>
+    <string name="cat_developer">Developer</string>
+    <string name="cat_everyday">Everyday</string>
+    <string name="cat_input">Smart Input</string>
+
+    <!-- Package Names & Descriptions (23 Packages) -->
+    <string name="pkg_converter_name">Metric &amp; Currency Conversions</string>
+    <string name="pkg_converter_desc">Convert currencies, length, mass, temperature, area, volume, and speed.</string>
+
+    <string name="pkg_investing_name">Investing Calculator</string>
+    <string name="pkg_investing_desc">Portfolio growth (inflation, fees &amp; taxes), ROI/CAGR, and dividend income.</string>
+
+    <string name="pkg_loan_name">Loan &amp; Mortgage Calculator</string>
+    <string name="pkg_loan_desc">Calculate monthly payments, total interest, and amortization.</string>
+
+    <string name="pkg_tip_name">Tip &amp; Bill Splitter</string>
+    <string name="pkg_tip_desc">Quick tip presets, tax options, and per-person bill splitting.</string>
+
+    <string name="pkg_discount_name">Discount &amp; VAT / Sales Tax</string>
+    <string name="pkg_discount_desc">Compute percentage discounts, original prices, and VAT/sales tax.</string>
+
+    <string name="pkg_compound_name">Compound Interest &amp; Savings</string>
+    <string name="pkg_compound_desc">Project future value with recurring deposits and compounding.</string>
+
+    <string name="pkg_datetime_name">Date &amp; Time Calculator</string>
+    <string name="pkg_datetime_desc">Days between dates, add or subtract durations, and weekdays.</string>
+
+    <string name="pkg_fuel_name">Fuel &amp; Trip Cost</string>
+    <string name="pkg_fuel_desc">Estimate fuel usage (L/100km or MPG) and split trip costs.</string>
+
+    <string name="pkg_health_name">Health &amp; Fitness</string>
+    <string name="pkg_health_desc">BMI, BMR / daily calories (TDEE), and running pace calculator.</string>
+
+    <string name="pkg_geometry_name">Geometry Calculations</string>
+    <string name="pkg_geometry_desc">Calculate area, perimeter, and volume for 2D &amp; 3D shapes.</string>
+
+    <string name="pkg_graphing_name">Graphing Calculator</string>
+    <string name="pkg_graphing_desc">Plot y = f(x) functions interactively with zoom, pan, and trace.</string>
+
+    <string name="pkg_equations_name">Equation Solver</string>
+    <string name="pkg_equations_desc">Solve linear, quadratic, and 2×2 simultaneous linear equations.</string>
+
+    <string name="pkg_matrix_name">Matrix &amp; Vector Operations</string>
+    <string name="pkg_matrix_desc">Determinant, inverse, transpose, dot/cross product, and multiplication.</string>
+
+    <string name="pkg_stats_name">Statistics &amp; Probability</string>
+    <string name="pkg_stats_desc">Mean, median, standard deviation, variance, nPr, nCr, and binomial.</string>
+
+    <string name="pkg_fractions_name">Fraction &amp; Ratio Calculator</string>
+    <string name="pkg_fractions_desc">Exact fraction arithmetic, decimal conversion, and ratio scaling.</string>
+
+    <string name="pkg_constants_name">Constants &amp; Formula Library</string>
+    <string name="pkg_constants_desc">Searchable physical/math constants and quick-fill formulas.</string>
+
+    <string name="pkg_programmer_name">Programmer Mode</string>
+    <string name="pkg_programmer_desc">HEX/DEC/OCT/BIN conversion, bitwise operators, and bit widths.</string>
+
+    <string name="pkg_data_name">Data Size &amp; Bandwidth</string>
+    <string name="pkg_data_desc">Convert B/KB/MB/GB/TB (SI &amp; binary) and estimate transfer times.</string>
+
+    <string name="pkg_color_name">Color &amp; Aspect Ratio</string>
+    <string name="pkg_color_desc">HEX/RGB/HSL conversion, WCAG contrast checker, and aspect ratio.</string>
+
+    <string name="pkg_electronics_name">Electronics (Ohm\'s Law)</string>
+    <string name="pkg_electronics_desc">Voltage, current, resistance, power solver, and resistor bands.</string>
+
+    <string name="pkg_photoscan_name">Photo Scan</string>
+    <string name="pkg_photoscan_desc">Scan printed math equations with your camera or gallery.</string>
+
+    <string name="pkg_voice_name">Voice Input</string>
+    <string name="pkg_voice_desc">Speak calculations aloud and hear results spoken back.</string>
+
+    <string name="pkg_notepad_name">Notepad / Tape Calculator</string>
+    <string name="pkg_notepad_desc">Multi-line labeled calculations with variables and live totals.</string>
+
+    <!-- Converter Package -->
+    <string name="conv_cat_currency">Currency</string>
+    <string name="conv_cat_length">Length</string>
+    <string name="conv_cat_mass">Mass</string>
+    <string name="conv_cat_temp">Temp</string>
+    <string name="conv_cat_area">Area</string>
+    <string name="conv_cat_volume">Volume</string>
+    <string name="conv_cat_speed">Speed</string>
+    <string name="conv_amount">Amount (%1$s)</string>
+    <string name="conv_from">From</string>
+    <string name="conv_to">To</string>
+    <string name="conv_swap_units">Swap units</string>
+    <string name="conv_offline_rates">Offline reference rates</string>
+    <string name="conv_synced_rates">Synced rates: %1$s</string>
+    <string name="conv_sync_failed">Sync failed. Check connection.</string>
+    <string name="conv_sync_rates">Sync rates</string>
+    <string name="conv_syncing">Syncing…</string>
 </resources>

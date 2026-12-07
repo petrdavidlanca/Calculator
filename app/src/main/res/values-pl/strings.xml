@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kalkulator</string>
+
+    <!-- Core UI & Accessibility -->
+    <string name="cd_history">Historia</string>
+    <string name="cd_history_paused">Historia (wstrzymana)</string>
+    <string name="cd_toggle_scientific">Przełącz tryb naukowy</string>
+    <string name="cd_manage_packages">Zarządzaj pakietami</string>
+    <string name="cd_back_to_calculator">Powrót do kalkulatora</string>
+    <string name="cd_all_clear">Wyczyść wszystko</string>
+    <string name="cd_parentheses">Nawiasy</string>
+    <string name="cd_percent">Procent</string>
+    <string name="cd_divide">Podziel</string>
+    <string name="cd_multiply">Pomnóż</string>
+    <string name="cd_subtract">Odejmij</string>
+    <string name="cd_add">Dodaj</string>
+    <string name="cd_decimal">Separator dziesiętny</string>
+    <string name="cd_backspace">Usuń znak</string>
+    <string name="cd_equals">Równa się</string>
+    <string name="angle_deg">DEG</string>
+    <string name="angle_rad">RAD</string>
+
+    <!-- Error messages -->
+    <string name="err_divide_by_zero">Nie można dzielić przez 0</string>
+    <string name="err_invalid_input">Nieprawidłowe dane</string>
+    <string name="err_undefined">Nieokreślone</string>
+    <string name="err_overflow">Przepełnienie</string>
+    <string name="err_generic">Błąd</string>
+
+    <!-- History Sheet -->
+    <string name="history_title">Historia</string>
+    <string name="history_clear_all">Wyczyść wszystko</string>
+    <string name="history_paused_title">Historia wstrzymana</string>
+    <string name="history_save_title">Zapisuj historię</string>
+    <string name="history_paused_subtitle">Nowe obliczenia nie będą zapisywane</string>
+    <string name="history_save_subtitle">Automatycznie zapisuj obliczenia</string>
+    <string name="history_empty_paused">Historia jest wstrzymana</string>
+    <string name="history_empty">Brak obliczeń</string>
+
+    <!-- Packages Screen -->
+    <string name="packages_title">Pakiety</string>
+    <string name="packages_subtitle">Dostosuj kalkulator, instalując, odinstalowując, włączając lub wyłączając pakiety funkcji.</string>
+    <string name="packages_filter_all">Wszystkie</string>
+    <string name="packages_installed_header">Zainstalowane (%1$d)</string>
+    <string name="packages_available_header">Dostępne (%1$d)</string>
+    <string name="packages_install">Zainstaluj</string>
+    <string name="packages_uninstall">Odinstaluj</string>
+    <string name="packages_preview_module">Podgląd modułu</string>
+    <string name="use_result_in_calculator">Użyj wyniku w kalkulatorze</string>
+
+    <!-- Package Categories -->
+    <string name="cat_conversions">Konwersje</string>
+    <string name="cat_finance">Finanse</string>
+    <string name="cat_math">Matematyka i STEM</string>
+    <string name="cat_developer">Programista</string>
+    <string name="cat_everyday">Codzienne</string>
+    <string name="cat_input">Inteligentne wprowadzanie</string>
+
+    <!-- Package Names & Descriptions (23 Packages) -->
+    <string name="pkg_converter_name">Konwersje jednostek i walut</string>
+    <string name="pkg_converter_desc">Przeliczaj waluty, długość, masę, temperaturę, powierzchnię, objętość i prędkość.</string>
+
+    <string name="pkg_investing_name">Kalkulator inwestycyjny</string>
+    <string name="pkg_investing_desc">Wzrost portfela (inflacja, opłaty i podatki), ROI/CAGR oraz dochód z dywidend.</string>
+
+    <string name="pkg_loan_name">Kalkulator kredytu i hipoteki</string>
+    <string name="pkg_loan_desc">Obliczaj raty miesięczne, całkowite odsetki i amortyzację.</string>
+
+    <string name="pkg_tip_name">Napiwek i podział rachunku</string>
+    <string name="pkg_tip_desc">Szybkie stawki napiwku, opcje podatkowe i podział rachunku na osoby.</string>
+
+    <string name="pkg_discount_name">Rabat i podatek VAT</string>
+    <string name="pkg_discount_desc">Obliczaj rabaty procentowe, ceny początkowe oraz podatek VAT.</string>
+
+    <string name="pkg_compound_name">Procent składany i oszczędności</string>
+    <string name="pkg_compound_desc">Prognozuj przyszłą wartość przy regularnych wpłatach i kapitalizacji.</string>
+
+    <string name="pkg_datetime_name">Kalkulator daty i czasu</string>
+    <string name="pkg_datetime_desc">Dni między datami, dodawanie lub odejmowanie okresów i dni tygodnia.</string>
+
+    <string name="pkg_fuel_name">Paliwo i koszt podróży</string>
+    <string name="pkg_fuel_desc">Szacuj zużycie paliwa (L/100km lub MPG) i dziel koszty podróży.</string>
+
+    <string name="pkg_health_name">Zdrowie i fitness</string>
+    <string name="pkg_health_desc">BMI, BMR / dzienne zapotrzebowanie kaloryczne (TDEE) oraz tempo biegu.</string>
+
+    <string name="pkg_geometry_name">Obliczenia geometryczne</string>
+    <string name="pkg_geometry_desc">Obliczaj pole, obwód i objętość figur 2D oraz brył 3D.</string>
+
+    <string name="pkg_graphing_name">Kalkulator graficzny</string>
+    <string name="pkg_graphing_desc">Rysuj funkcje y = f(x) interaktywnie z powiększaniem, przesuwaniem i śledzeniem.</string>
+
+    <string name="pkg_equations_name">Rozwiązywanie równań</string>
+    <string name="pkg_equations_desc">Rozwiązuj równania liniowe, kwadratowe i układy równań 2×2.</string>
+
+    <string name="pkg_matrix_name">Operacje na macierzach i wektorach</string>
+    <string name="pkg_matrix_desc">Wyznacznik, macierz odwrotna, transpozycja, iloczyn skalarny/wektorowy i mnożenie.</string>
+
+    <string name="pkg_stats_name">Statystyka i prawdopodobieństwo</string>
+    <string name="pkg_stats_desc">Średnia, mediana, odchylenie standardowe, wariancja, nPr, nCr i rozkład dwumianowy.</string>
+
+    <string name="pkg_fractions_name">Kalkulator ułamków i proporcji</string>
+    <string name="pkg_fractions_desc">Dokładna arytmetyka ułamków, zamiana na dziesiętne i skalowanie proporcji.</string>
+
+    <string name="pkg_constants_name">Biblioteka stałych i wzorów</string>
+    <string name="pkg_constants_desc">Przeszukiwalne stałe fizyczne/matematyczne i wzory szybkiego wypełniania.</string>
+
+    <string name="pkg_programmer_name">Tryb programisty</string>
+    <string name="pkg_programmer_desc">Konwersja HEX/DEC/OCT/BIN, operacje bitowe i szerokości bitowe.</string>
+
+    <string name="pkg_data_name">Rozmiar danych i przepustowość</string>
+    <string name="pkg_data_desc">Przeliczaj B/KB/MB/GB/TB (SI i binarne) oraz szacuj czas transferu.</string>
+
+    <string name="pkg_color_name">Kolory i proporcje obrazu</string>
+    <string name="pkg_color_desc">Konwersja HEX/RGB/HSL, sprawdzanie kontrastu WCAG i proporcji ekranu.</string>
+
+    <string name="pkg_electronics_name">Elektronika (prawo Ohma)</string>
+    <string name="pkg_electronics_desc">Napięcie, prąd, opór, moc oraz kody paskowe rezystorów.</string>
+
+    <string name="pkg_photoscan_name">Skanowanie ze zdjęcia</string>
+    <string name="pkg_photoscan_desc">Skanuj wydrukowane równania matematyczne aparatem lub z galerii.</string>
+
+    <string name="pkg_voice_name">Wprowadzanie głosowe</string>
+    <string name="pkg_voice_desc">Dyktuj obliczenia na głos i odsłuchuj wyniki.</string>
+
+    <string name="pkg_notepad_name">Notatnik / kalkulator taśmowy</string>
+    <string name="pkg_notepad_desc">Wielowierszowe obliczenia z etykietami, zmiennymi i sumami na żywo.</string>
+
+    <!-- Converter Package -->
+    <string name="conv_cat_currency">Waluta</string>
+    <string name="conv_cat_length">Długość</string>
+    <string name="conv_cat_mass">Masa</string>
+    <string name="conv_cat_temp">Temp.</string>
+    <string name="conv_cat_area">Powierzchnia</string>
+    <string name="conv_cat_volume">Objętość</string>
+    <string name="conv_cat_speed">Prędkość</string>
+    <string name="conv_amount">Wartość (%1$s)</string>
+    <string name="conv_from">Z</string>
+    <string name="conv_to">Na</string>
+    <string name="conv_swap_units">Zamień jednostki</string>
+    <string name="conv_offline_rates">Kursy referencyjne offline</string>
+    <string name="conv_synced_rates">Zsynchronizowane kursy: %1$s</string>
+    <string name="conv_sync_failed">Błąd synchronizacji. Sprawdź połączenie.</string>
+    <string name="conv_sync_rates">Synchronizuj kursy</string>
+    <string name="conv_syncing">Synchronizowanie…</string>
+</resources>

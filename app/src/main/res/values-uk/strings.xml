@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Калькулятор</string>
+
+    <!-- Core UI & Accessibility -->
+    <string name="cd_history">Історія</string>
+    <string name="cd_history_paused">Історія (на паузі)</string>
+    <string name="cd_toggle_scientific">Перемкнути науковий режим</string>
+    <string name="cd_manage_packages">Керування модулями</string>
+    <string name="cd_back_to_calculator">Назад до калькулятора</string>
+    <string name="cd_all_clear">Очистити все</string>
+    <string name="cd_parentheses">Дужки</string>
+    <string name="cd_percent">Відсоток</string>
+    <string name="cd_divide">Поділити</string>
+    <string name="cd_multiply">Помножити</string>
+    <string name="cd_subtract">Відняти</string>
+    <string name="cd_add">Додати</string>
+    <string name="cd_decimal">Десяткова крапка</string>
+    <string name="cd_backspace">Видалити символ</string>
+    <string name="cd_equals">Дорівнює</string>
+    <string name="angle_deg">DEG</string>
+    <string name="angle_rad">RAD</string>
+
+    <!-- Error messages -->
+    <string name="err_divide_by_zero">Ділення на 0 неможливе</string>
+    <string name="err_invalid_input">Некоректний ввід</string>
+    <string name="err_undefined">Не визначено</string>
+    <string name="err_overflow">Переповнення</string>
+    <string name="err_generic">Помилка</string>
+
+    <!-- History Sheet -->
+    <string name="history_title">Історія</string>
+    <string name="history_clear_all">Очистити все</string>
+    <string name="history_paused_title">Історію призупинено</string>
+    <string name="history_save_title">Зберігати історію</string>
+    <string name="history_paused_subtitle">Нові обчислення не записуватимуться</string>
+    <string name="history_save_subtitle">Автоматично зберігати обчислення</string>
+    <string name="history_empty_paused">Історію призупинено</string>
+    <string name="history_empty">Обчислень ще немає</string>
+
+    <!-- Packages Screen -->
+    <string name="packages_title">Модулі</string>
+    <string name="packages_subtitle">Налаштуйте калькулятор, встановлюючи, видаляючи, вмикаючи або вимикаючи модулі функцій.</string>
+    <string name="packages_filter_all">Усі</string>
+    <string name="packages_installed_header">Встановлені (%1$d)</string>
+    <string name="packages_available_header">Доступні (%1$d)</string>
+    <string name="packages_install">Встановити</string>
+    <string name="packages_uninstall">Видалити</string>
+    <string name="packages_preview_module">Попередній перегляд</string>
+    <string name="use_result_in_calculator">Використати результат у калькуляторі</string>
+
+    <!-- Package Categories -->
+    <string name="cat_conversions">Конвертація</string>
+    <string name="cat_finance">Фінанси</string>
+    <string name="cat_math">Математика і STEM</string>
+    <string name="cat_developer">Розробка</string>
+    <string name="cat_everyday">Повсякденне</string>
+    <string name="cat_input">Розумний ввід</string>
+
+    <!-- Package Names & Descriptions (23 Packages) -->
+    <string name="pkg_converter_name">Конвертер одиниць і валют</string>
+    <string name="pkg_converter_desc">Перетворення валют, довжини, маси, температури, площі, об\'єму та швидкості.</string>
+
+    <string name="pkg_investing_name">Калькулятор інвестицій</string>
+    <string name="pkg_investing_desc">Зростання портфеля (інфляція, комісії та податки), ROI/CAGR і дивіденди.</string>
+
+    <string name="pkg_loan_name">Кредитний та іпотечний калькулятор</string>
+    <string name="pkg_loan_desc">Розрахунок щомісячних платежів, загальних відсотків та амортизації.</string>
+
+    <string name="pkg_tip_name">Чайові та поділ рахунку</string>
+    <string name="pkg_tip_desc">Швидкий вибір чайових, урахування податку та поділ рахунку між людьми.</string>
+
+    <string name="pkg_discount_name">Знижки та ПДВ / податки</string>
+    <string name="pkg_discount_desc">Обчислення відсоткових знижок, початкової ціни та ПДВ/податку з продажу.</string>
+
+    <string name="pkg_compound_name">Складний відсоток і заощадження</string>
+    <string name="pkg_compound_desc">Прогноз майбутньої вартості з регулярними внесками та капіталізацією.</string>
+
+    <string name="pkg_datetime_name">Калькулятор дат і часу</string>
+    <string name="pkg_datetime_desc">Дні між датами, додавання або віднімання проміжків і дні тижня.</string>
+
+    <string name="pkg_fuel_name">Пальне та вартість поїздки</string>
+    <string name="pkg_fuel_desc">Оцінка витрати пального (л/100 км або MPG) та поділ витрат на дорогу.</string>
+
+    <string name="pkg_health_name">Здоров\'я та фітнес</string>
+    <string name="pkg_health_desc">ІМТ, базовий метаболізм / добові калорії (TDEE) та темп бігу.</string>
+
+    <string name="pkg_geometry_name">Геометричні обчислення</string>
+    <string name="pkg_geometry_desc">Розрахунок площі, периметра та об\'єму для 2D і 3D фігур.</string>
+
+    <string name="pkg_graphing_name">Графічний калькулятор</string>
+    <string name="pkg_graphing_desc">Інтерактивна побудова графіків y = f(x) з масштабуванням, панорамуванням і трасуванням.</string>
+
+    <string name="pkg_equations_name">Розв\'язання рівнянь</string>
+    <string name="pkg_equations_desc">Розв\'язуйте лінійні, квадратні рівняння та системи 2×2.</string>
+
+    <string name="pkg_matrix_name">Матриці та вектори</string>
+    <string name="pkg_matrix_desc">Визначник, обернена матриця, транспонування, скалярний/векторний добуток і множення.</string>
+
+    <string name="pkg_stats_name">Статистика та ймовірність</string>
+    <string name="pkg_stats_desc">Середнє, медіана, стандартне відхилення, дисперсія, nPr, nCr і біноміальний розподіл.</string>
+
+    <string name="pkg_fractions_name">Калькулятор дробів і пропорцій</string>
+    <string name="pkg_fractions_desc">Точна арифметика дробів, перетворення в десяткові та масштабування співвідношень.</string>
+
+    <string name="pkg_constants_name">Бібліотека констант і формул</string>
+    <string name="pkg_constants_desc">Пошук фізичних і математичних констант та формули швидкого заповнення.</string>
+
+    <string name="pkg_programmer_name">Режим програміста</string>
+    <string name="pkg_programmer_desc">Перетворення HEX/DEC/OCT/BIN, побітові оператори та розрядність.</string>
+
+    <string name="pkg_data_name">Обсяг даних і пропускна здатність</string>
+    <string name="pkg_data_desc">Перетворення Б/КБ/МБ/ГБ/ТБ (СІ та двійкові) й оцінка часу передачі.</string>
+
+    <string name="pkg_color_name">Кольори та співвідношення сторін</string>
+    <string name="pkg_color_desc">Перетворення HEX/RGB/HSL, перевірка контрастності WCAG та пропорцій.</string>
+
+    <string name="pkg_electronics_name">Електроніка (закон Ома)</string>
+    <string name="pkg_electronics_desc">Напруга, струм, опір, потужність і колірне маркування резисторів.</string>
+
+    <string name="pkg_photoscan_name">Фотосканування</string>
+    <string name="pkg_photoscan_desc">Скануйте друковані математичні рівняння камерою або з галереї.</string>
+
+    <string name="pkg_voice_name">Голосовий ввід</string>
+    <string name="pkg_voice_desc">Диктуйте обчислення вголос і слухайте озвучені результати.</string>
+
+    <string name="pkg_notepad_name">Блокнот / стрічковий калькулятор</string>
+    <string name="pkg_notepad_desc">Багаторядкові обчислення з підписами, змінними та підсумками наживо.</string>
+
+    <!-- Converter Package -->
+    <string name="conv_cat_currency">Валюта</string>
+    <string name="conv_cat_length">Довжина</string>
+    <string name="conv_cat_mass">Маса</string>
+    <string name="conv_cat_temp">Темп.</string>
+    <string name="conv_cat_area">Площа</string>
+    <string name="conv_cat_volume">Об\'єм</string>
+    <string name="conv_cat_speed">Швидкість</string>
+    <string name="conv_amount">Значення (%1$s)</string>
+    <string name="conv_from">З</string>
+    <string name="conv_to">У</string>
+    <string name="conv_swap_units">Поміняти одиниці</string>
+    <string name="conv_offline_rates">Офлайн-довідкові курси</string>
+    <string name="conv_synced_rates">Оновлені курси: %1$s</string>
+    <string name="conv_sync_failed">Помилка синхронізації. Перевірте з\'єднання.</string>
+    <string name="conv_sync_rates">Оновити курси</string>
+    <string name="conv_syncing">Оновлення…</string>
+</resources>

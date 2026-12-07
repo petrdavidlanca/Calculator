@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">계산기</string>
+
+    <!-- Core UI & Accessibility -->
+    <string name="cd_history">기록</string>
+    <string name="cd_history_paused">기록 (일시 중지됨)</string>
+    <string name="cd_toggle_scientific">공학용 모드 전환</string>
+    <string name="cd_manage_packages">패키지 관리</string>
+    <string name="cd_back_to_calculator">계산기로 돌아가기</string>
+    <string name="cd_all_clear">모두 지우기</string>
+    <string name="cd_parentheses">괄호</string>
+    <string name="cd_percent">퍼센트</string>
+    <string name="cd_divide">나누기</string>
+    <string name="cd_multiply">곱하기</string>
+    <string name="cd_subtract">빼기</string>
+    <string name="cd_add">더하기</string>
+    <string name="cd_decimal">소수점</string>
+    <string name="cd_backspace">지우기</string>
+    <string name="cd_equals">등호</string>
+    <string name="angle_deg">DEG</string>
+    <string name="angle_rad">RAD</string>
+
+    <!-- Error messages -->
+    <string name="err_divide_by_zero">0으로 나눌 수 없습니다</string>
+    <string name="err_invalid_input">잘못된 입력</string>
+    <string name="err_undefined">정의되지 않음</string>
+    <string name="err_overflow">오버플로</string>
+    <string name="err_generic">오류</string>
+
+    <!-- History Sheet -->
+    <string name="history_title">기록</string>
+    <string name="history_clear_all">모두 지우기</string>
+    <string name="history_paused_title">기록 일시 중지됨</string>
+    <string name="history_save_title">기록 저장</string>
+    <string name="history_paused_subtitle">새 계산은 기록되지 않습니다</string>
+    <string name="history_save_subtitle">계산을 자동으로 기록합니다</string>
+    <string name="history_empty_paused">기록이 일시 중지되었습니다</string>
+    <string name="history_empty">아직 계산 기록이 없습니다</string>
+
+    <!-- Packages Screen -->
+    <string name="packages_title">패키지</string>
+    <string name="packages_subtitle">기능 패키지를 설치, 제거, 활성화 또는 비활성화하여 계산기를 맞춤 설정하세요.</string>
+    <string name="packages_filter_all">전체</string>
+    <string name="packages_installed_header">설치됨 (%1$d)</string>
+    <string name="packages_available_header">사용 가능 (%1$d)</string>
+    <string name="packages_install">설치</string>
+    <string name="packages_uninstall">제거</string>
+    <string name="packages_preview_module">모듈 미리보기</string>
+    <string name="use_result_in_calculator">계산기에서 결과 사용</string>
+
+    <!-- Package Categories -->
+    <string name="cat_conversions">단위 변환</string>
+    <string name="cat_finance">금융</string>
+    <string name="cat_math">수학 및 STEM</string>
+    <string name="cat_developer">개발자</string>
+    <string name="cat_everyday">일상</string>
+    <string name="cat_input">스마트 입력</string>
+
+    <!-- Package Names & Descriptions (23 Packages) -->
+    <string name="pkg_converter_name">단위 및 환율 변환기</string>
+    <string name="pkg_converter_desc">통화, 길이, 질량, 온도, 넓이, 부피 및 속도를 변환합니다.</string>
+
+    <string name="pkg_investing_name">투자 계산기</string>
+    <string name="pkg_investing_desc">포트폴리오 성장(인플레이션, 수수료 및 세금), ROI/CAGR 및 배당 수익.</string>
+
+    <string name="pkg_loan_name">대출 및 모기지 계산기</string>
+    <string name="pkg_loan_desc">월 상환액, 총 이자 및 상환 일정을 계산합니다.</string>
+
+    <string name="pkg_tip_name">팁 및 더치페이 계산기</string>
+    <string name="pkg_tip_desc">빠른 팁 프리셋, 세금 옵션 및 인당 금액 분할.</string>
+
+    <string name="pkg_discount_name">할인 및 부가가치세</string>
+    <string name="pkg_discount_desc">할인율, 원래 가격 및 부가가치세/판매세를 계산합니다.</string>
+
+    <string name="pkg_compound_name">복리 및 저축</string>
+    <string name="pkg_compound_desc">정기 적립과 복리를 반영해 미래 가치를 예측합니다.</string>
+
+    <string name="pkg_datetime_name">날짜 및 시간 계산기</string>
+    <string name="pkg_datetime_desc">날짜 간 일수, 기간 더하기/빼기 및 요일을 계산합니다.</string>
+
+    <string name="pkg_fuel_name">연비 및 여행 비용</string>
+    <string name="pkg_fuel_desc">연비(L/100km 또는 MPG)를 추정하고 여행 경비를 나눕니다.</string>
+
+    <string name="pkg_health_name">건강 및 피트니스</string>
+    <string name="pkg_health_desc">BMI, 기초대사량/일일 칼로리(TDEE) 및 러닝 페이스 계산기.</string>
+
+    <string name="pkg_geometry_name">기하 계산</string>
+    <string name="pkg_geometry_desc">2D 및 3D 도형의 넓이, 둘레 및 부피를 계산합니다.</string>
+
+    <string name="pkg_graphing_name">그래프 계산기</string>
+    <string name="pkg_graphing_desc">확대, 이동 및 추적을 지원하며 y = f(x) 함수를 대화형으로 그립니다.</string>
+
+    <string name="pkg_equations_name">방정식 풀이</string>
+    <string name="pkg_equations_desc">일차, 이차 방정식 및 2×2 연립 일차 방정식을 풉니다.</string>
+
+    <string name="pkg_matrix_name">행렬 및 벡터 연산</string>
+    <string name="pkg_matrix_desc">행렬식, 역행렬, 전치, 내적/외적 및 행렬 곱셈.</string>
+
+    <string name="pkg_stats_name">통계 및 확률</string>
+    <string name="pkg_stats_desc">평균, 중앙값, 표준편차, 분산, nPr, nCr 및 이항 분포.</string>
+
+    <string name="pkg_fractions_name">분수 및 비율 계산기</string>
+    <string name="pkg_fractions_desc">정확한 분수 연산, 소수 변환 및 비율 스케일링.</string>
+
+    <string name="pkg_constants_name">상수 및 공식 라이브러리</string>
+    <string name="pkg_constants_desc">검색 가능한 물리/수학 상수와 빠른 입력 공식.</string>
+
+    <string name="pkg_programmer_name">프로그래머 모드</string>
+    <string name="pkg_programmer_desc">HEX/DEC/OCT/BIN 변환, 비트 연산자 및 비트 폭 지원.</string>
+
+    <string name="pkg_data_name">데이터 크기 및 대역폭</string>
+    <string name="pkg_data_desc">B/KB/MB/GB/TB(SI 및 이진) 변환 및 전송 시간 추정.</string>
+
+    <string name="pkg_color_name">색상 및 화면 비율</string>
+    <string name="pkg_color_desc">HEX/RGB/HSL 변환, WCAG 대비 검사기 및 화면 비율.</string>
+
+    <string name="pkg_electronics_name">전자공학 (옴의 법칙)</string>
+    <string name="pkg_electronics_desc">전압, 전류, 저항, 전력 계산 및 저항 색띠 해석.</string>
+
+    <string name="pkg_photoscan_name">사진 스캔</string>
+    <string name="pkg_photoscan_desc">카메라나 갤러리에서 인쇄된 수식을 스캔합니다.</string>
+
+    <string name="pkg_voice_name">음성 입력</string>
+    <string name="pkg_voice_desc">계산식을 말로 입력하고 결과를 음성으로 듣습니다.</string>
+
+    <string name="pkg_notepad_name">메모장 / 테이프 계산기</string>
+    <string name="pkg_notepad_desc">라벨, 변수 및 실시간 합계를 지원하는 여러 줄 계산.</string>
+
+    <!-- Converter Package -->
+    <string name="conv_cat_currency">통화</string>
+    <string name="conv_cat_length">길이</string>
+    <string name="conv_cat_mass">질량</string>
+    <string name="conv_cat_temp">온도</string>
+    <string name="conv_cat_area">넓이</string>
+    <string name="conv_cat_volume">부피</string>
+    <string name="conv_cat_speed">속도</string>
+    <string name="conv_amount">값 (%1$s)</string>
+    <string name="conv_from">변환 전</string>
+    <string name="conv_to">변환 후</string>
+    <string name="conv_swap_units">단위 바꾸기</string>
+    <string name="conv_offline_rates">오프라인 기준 환율</string>
+    <string name="conv_synced_rates">동기화된 환율: %1$s</string>
+    <string name="conv_sync_failed">동기화 실패. 연결을 확인하세요.</string>
+    <string name="conv_sync_rates">환율 동기화</string>
+    <string name="conv_syncing">동기화 중…</string>
+</resources>

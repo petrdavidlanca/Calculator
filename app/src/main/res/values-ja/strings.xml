@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">電卓</string>
+
+    <!-- Core UI & Accessibility -->
+    <string name="cd_history">履歴</string>
+    <string name="cd_history_paused">履歴（一時停止中）</string>
+    <string name="cd_toggle_scientific">関数電卓モードを切り替え</string>
+    <string name="cd_manage_packages">パッケージを管理</string>
+    <string name="cd_back_to_calculator">電卓に戻る</string>
+    <string name="cd_all_clear">すべてクリア</string>
+    <string name="cd_parentheses">括弧</string>
+    <string name="cd_percent">パーセント</string>
+    <string name="cd_divide">割る</string>
+    <string name="cd_multiply">掛ける</string>
+    <string name="cd_subtract">引く</string>
+    <string name="cd_add">足す</string>
+    <string name="cd_decimal">小数点</string>
+    <string name="cd_backspace">1文字削除</string>
+    <string name="cd_equals">イコール</string>
+    <string name="angle_deg">DEG</string>
+    <string name="angle_rad">RAD</string>
+
+    <!-- Error messages -->
+    <string name="err_divide_by_zero">0で割ることはできません</string>
+    <string name="err_invalid_input">無効な入力</string>
+    <string name="err_undefined">未定義</string>
+    <string name="err_overflow">オーバーフロー</string>
+    <string name="err_generic">エラー</string>
+
+    <!-- History Sheet -->
+    <string name="history_title">履歴</string>
+    <string name="history_clear_all">すべてクリア</string>
+    <string name="history_paused_title">履歴を一時停止中</string>
+    <string name="history_save_title">履歴を保存</string>
+    <string name="history_paused_subtitle">新しい計算は記録されません</string>
+    <string name="history_save_subtitle">計算を自動的に記録します</string>
+    <string name="history_empty_paused">履歴は一時停止中です</string>
+    <string name="history_empty">計算履歴はまだありません</string>
+
+    <!-- Packages Screen -->
+    <string name="packages_title">パッケージ</string>
+    <string name="packages_subtitle">機能パッケージをインストール、アンインストール、有効化、無効化して電卓をカスタマイズできます。</string>
+    <string name="packages_filter_all">すべて</string>
+    <string name="packages_installed_header">インストール済み (%1$d)</string>
+    <string name="packages_available_header">利用可能 (%1$d)</string>
+    <string name="packages_install">インストール</string>
+    <string name="packages_uninstall">アンインストール</string>
+    <string name="packages_preview_module">モジュールをプレビュー</string>
+    <string name="use_result_in_calculator">結果を電卓で使用</string>
+
+    <!-- Package Categories -->
+    <string name="cat_conversions">単位変換</string>
+    <string name="cat_finance">金融</string>
+    <string name="cat_math">数学・STEM</string>
+    <string name="cat_developer">開発者</string>
+    <string name="cat_everyday">日常</string>
+    <string name="cat_input">スマート入力</string>
+
+    <!-- Package Names & Descriptions (23 Packages) -->
+    <string name="pkg_converter_name">単位・通貨コンバーター</string>
+    <string name="pkg_converter_desc">通貨、長さ、質量、温度、面積、体積、速度を変換します。</string>
+
+    <string name="pkg_investing_name">投資計算ツール</string>
+    <string name="pkg_investing_desc">ポートフォリオ成長（インフレ・手数料・税金）、ROI/CAGR、配当収入を試算します。</string>
+
+    <string name="pkg_loan_name">ローン・住宅ローン計算</string>
+    <string name="pkg_loan_desc">毎月の返済額、総利息、償還表を計算します。</string>
+
+    <string name="pkg_tip_name">チップ・割り勘計算</string>
+    <string name="pkg_tip_desc">チップ率プリセット、税金設定、1人あたりの割り勘を計算します。</string>
+
+    <string name="pkg_discount_name">割引・消費税計算</string>
+    <string name="pkg_discount_desc">割引率、元の価格、消費税・付加価値税を計算します。</string>
+
+    <string name="pkg_compound_name">複利・積立計算</string>
+    <string name="pkg_compound_desc">定期積立と複利運用による将来価値を予測します。</string>
+
+    <string name="pkg_datetime_name">日付・時刻計算</string>
+    <string name="pkg_datetime_desc">日付間の日数計算、期間の加減算、曜日確認ができます。</string>
+
+    <string name="pkg_fuel_name">燃費・ドライブ費用</string>
+    <string name="pkg_fuel_desc">燃費（L/100km または MPG）を見積もり、旅行費用を割り勘できます。</string>
+
+    <string name="pkg_health_name">健康・フィットネス</string>
+    <string name="pkg_health_desc">BMI、基礎代謝・1日の消費カロリー（TDEE）、ランニングペースを計算します。</string>
+
+    <string name="pkg_geometry_name">幾何計算</string>
+    <string name="pkg_geometry_desc">2D・3D図形の面積、周長、体積を計算します。</string>
+
+    <string name="pkg_graphing_name">グラフ電卓</string>
+    <string name="pkg_graphing_desc">ズーム・移動・トレース対応で y = f(x) をインタラクティブに描画します。</string>
+
+    <string name="pkg_equations_name">方程式ソルバー</string>
+    <string name="pkg_equations_desc">1次方程式、2次方程式、2×2連立1次方程式を解きます。</string>
+
+    <string name="pkg_matrix_name">行列・ベクトル演算</string>
+    <string name="pkg_matrix_desc">行列式、逆行列、転置、内積・外積、行列の積を計算します。</string>
+
+    <string name="pkg_stats_name">統計・確率</string>
+    <string name="pkg_stats_desc">平均、中央値、標準偏差、分散、nPr、nCr、二項分布を計算します。</string>
+
+    <string name="pkg_fractions_name">分数・比率計算</string>
+    <string name="pkg_fractions_desc">正確な分数演算、小数変換、比率スケーリングを行います。</string>
+
+    <string name="pkg_constants_name">定数・公式ライブラリ</string>
+    <string name="pkg_constants_desc">物理・数学定数の検索とクイック入力公式を利用できます。</string>
+
+    <string name="pkg_programmer_name">プログラマーモード</string>
+    <string name="pkg_programmer_desc">HEX/DEC/OCT/BIN変換、ビット演算、ビット幅切り替えに対応します。</string>
+
+    <string name="pkg_data_name">データ容量・帯域幅</string>
+    <string name="pkg_data_desc">B/KB/MB/GB/TB（SIおよび2進）の変換と転送時間の見積もりを行います。</string>
+
+    <string name="pkg_color_name">カラー・アスペクト比</string>
+    <string name="pkg_color_desc">HEX/RGB/HSL変換、WCAGコントラスト比チェック、アスペクト比計算。</string>
+
+    <string name="pkg_electronics_name">電子工学（オームの法則）</string>
+    <string name="pkg_electronics_desc">電圧・電流・抵抗・電力の計算と抵抗カラーコード解析。</string>
+
+    <string name="pkg_photoscan_name">フォトスキャン</string>
+    <string name="pkg_photoscan_desc">カメラやギャラリーから印刷された数式を読み取ります。</string>
+
+    <string name="pkg_voice_name">音声入力</string>
+    <string name="pkg_voice_desc">数式を音声で入力し、結果を音声で読み上げます。</string>
+
+    <string name="pkg_notepad_name">メモ帳・テープ電卓</string>
+    <string name="pkg_notepad_desc">ラベル・変数・リアルタイム合計に対応した複数行計算。</string>
+
+    <!-- Converter Package -->
+    <string name="conv_cat_currency">通貨</string>
+    <string name="conv_cat_length">長さ</string>
+    <string name="conv_cat_mass">質量</string>
+    <string name="conv_cat_temp">温度</string>
+    <string name="conv_cat_area">面積</string>
+    <string name="conv_cat_volume">体積</string>
+    <string name="conv_cat_speed">速度</string>
+    <string name="conv_amount">値 (%1$s)</string>
+    <string name="conv_from">変換元</string>
+    <string name="conv_to">変換先</string>
+    <string name="conv_swap_units">単位を入れ替え</string>
+    <string name="conv_offline_rates">オフライン基準レート</string>
+    <string name="conv_synced_rates">同期済みレート: %1$s</string>
+    <string name="conv_sync_failed">同期に失敗しました。接続を確認してください。</string>
+    <string name="conv_sync_rates">レートを同期</string>
+    <string name="conv_syncing">同期中…</string>
+</resources>

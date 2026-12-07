@@ -43,8 +43,10 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
+import com.example.calculator.R
 import com.example.calculator.packages.CalculatorPackage
 import com.example.calculator.packages.PackageCategory
 import com.example.calculator.packages.common.sanitizeNumberInput
@@ -132,10 +134,19 @@ private fun MetricCurrencyConverterContent(
             horizontalArrangement = Arrangement.spacedBy(8.dp)
         ) {
             ConversionCategory.entries.forEach { category ->
+                val catLabel = when (category) {
+                    ConversionCategory.CURRENCY -> stringResource(R.string.conv_cat_currency)
+                    ConversionCategory.LENGTH -> stringResource(R.string.conv_cat_length)
+                    ConversionCategory.MASS -> stringResource(R.string.conv_cat_mass)
+                    ConversionCategory.TEMPERATURE -> stringResource(R.string.conv_cat_temp)
+                    ConversionCategory.AREA -> stringResource(R.string.conv_cat_area)
+                    ConversionCategory.VOLUME -> stringResource(R.string.conv_cat_volume)
+                    ConversionCategory.SPEED -> stringResource(R.string.conv_cat_speed)
+                }
                 FilterChip(
                     selected = selectedCategory == category,
                     onClick = { selectedCategory = category },
-                    label = { Text(category.label) }
+                    label = { Text(catLabel) }
                 )
             }
         }
@@ -147,13 +158,13 @@ private fun MetricCurrencyConverterContent(
                 onValueChange = { raw ->
                     inputText = sanitizeNumberInput(raw, allowNegative = true)
                 },
-                label = { Text("Amount (${fromUnit.symbol})") },
+                label = { Text(stringResource(R.string.conv_amount, fromUnit.symbol)) },
                 singleLine = true,
                 keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
                 modifier = Modifier.fillMaxWidth()
             )
             UnitDropdownField(
-                label = "From",
+                label = stringResource(R.string.conv_from),
                 selectedUnit = fromUnit,
                 units = units,
                 onSelect = { fromUnitId = it.id }
@@ -174,7 +185,7 @@ private fun MetricCurrencyConverterContent(
             ) {
                 Icon(
                     imageVector = CalculatorIcons.SwapVert,
-                    contentDescription = "Swap units"
+                    contentDescription = stringResource(R.string.conv_swap_units)
                 )
             }
         }
@@ -182,7 +193,7 @@ private fun MetricCurrencyConverterContent(
         // To unit & converted result
         Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
             UnitDropdownField(
-                label = "To",
+                label = stringResource(R.string.conv_to),
                 selectedUnit = toUnit,
                 units = units,
                 onSelect = { toUnitId = it.id }
@@ -215,6 +226,7 @@ private fun MetricCurrencyConverterContent(
 
         // Live currency exchange rate sync row
         if (selectedCategory == ConversionCategory.CURRENCY) {
+            val syncFailedText = stringResource(R.string.conv_sync_failed)
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.SpaceBetween,
@@ -224,8 +236,8 @@ private fun MetricCurrencyConverterContent(
                 val snapshot = rateSnapshot
                 val statusText = when {
                     errorMsg != null -> errorMsg
-                    snapshot != null -> "Synced rates: ${snapshot.updatedLabel}"
-                    else -> "Offline reference rates"
+                    snapshot != null -> stringResource(R.string.conv_synced_rates, snapshot.updatedLabel)
+                    else -> stringResource(R.string.conv_offline_rates)
                 }
                 Text(
                     text = statusText,
@@ -246,11 +258,11 @@ private fun MetricCurrencyConverterContent(
                         coroutineScope.launch {
                             val result = ExchangeRateService.fetchLatestRates()
                             if (result.isSuccess) {
-                                val snapshot = result.getOrThrow()
-                                rateStorage.save(snapshot)
-                                rateSnapshot = snapshot
+                                val updated = result.getOrThrow()
+                                rateStorage.save(updated)
+                                rateSnapshot = updated
                             } else {
-                                syncError = "Sync failed. Check connection."
+                                syncError = syncFailedText
                             }
                             isSyncingRates = false
                         }
@@ -263,7 +275,7 @@ private fun MetricCurrencyConverterContent(
                             strokeWidth = 2.dp
                         )
                         Spacer(modifier = Modifier.width(8.dp))
-                        Text("Syncing…")
+                        Text(stringResource(R.string.conv_syncing))
                     } else {
                         Icon(
                             imageVector = Icons.Rounded.Refresh,
@@ -271,7 +283,7 @@ private fun MetricCurrencyConverterContent(
                             modifier = Modifier.size(18.dp)
                         )
                         Spacer(modifier = Modifier.width(6.dp))
-                        Text("Sync rates")
+                        Text(stringResource(R.string.conv_sync_rates))
                     }
                 }
             }
@@ -288,7 +300,7 @@ private fun MetricCurrencyConverterContent(
             enabled = conversionResult.isSuccess,
             modifier = Modifier.fillMaxWidth()
         ) {
-            Text("Use result in calculator")
+            Text(stringResource(R.string.use_result_in_calculator))
         }
     }
 }

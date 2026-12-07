@@ -15,7 +15,10 @@ import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
+import com.example.calculator.R
 import com.example.calculator.packages.CalculatorPackage
+import com.example.calculator.packages.localizedName
 
 /**
  * Full-screen Material 3 host for any installed & enabled [CalculatorPackage].
@@ -34,12 +37,12 @@ fun PackageHostScreen(
         containerColor = MaterialTheme.colorScheme.surface,
         topBar = {
             TopAppBar(
-                title = { Text(pkg.name, maxLines = 1) },
+                title = { Text(pkg.localizedName(), maxLines = 1) },
                 navigationIcon = {
                     IconButton(onClick = onNavigateBack) {
                         Icon(
                             imageVector = Icons.AutoMirrored.Rounded.ArrowBack,
-                            contentDescription = "Back to calculator"
+                            contentDescription = stringResource(R.string.cd_back_to_calculator)
                         )
                     }
                 },

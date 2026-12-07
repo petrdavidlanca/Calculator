@@ -40,12 +40,17 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import com.example.calculator.R
 import com.example.calculator.packages.CalculatorPackage
 import com.example.calculator.packages.PackageCategory
 import com.example.calculator.packages.PackageInstallState
 import com.example.calculator.packages.PackageRegistry
+import com.example.calculator.packages.localizedDescription
+import com.example.calculator.packages.localizedLabel
+import com.example.calculator.packages.localizedName
 import com.example.calculator.ui.theme.CalculatorTheme
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -76,12 +81,12 @@ fun PackagesScreen(
         containerColor = MaterialTheme.colorScheme.surface,
         topBar = {
             TopAppBar(
-                title = { Text("Packages") },
+                title = { Text(stringResource(R.string.packages_title)) },
                 navigationIcon = {
                     IconButton(onClick = onNavigateBack) {
                         Icon(
                             imageVector = Icons.AutoMirrored.Rounded.ArrowBack,
-                            contentDescription = "Back to calculator"
+                            contentDescription = stringResource(R.string.cd_back_to_calculator)
                         )
                     }
                 },
@@ -102,7 +107,7 @@ fun PackagesScreen(
         ) {
             item(key = "subtitle") {
                 Text(
-                    text = "Customize your calculator by installing, uninstalling, enabling, or disabling feature packages.",
+                    text = stringResource(R.string.packages_subtitle),
                     style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
@@ -118,7 +123,7 @@ fun PackagesScreen(
                     FilterChip(
                         selected = selectedCategory == null,
                         onClick = { selectedCategory = null },
-                        label = { Text("All") }
+                        label = { Text(stringResource(R.string.packages_filter_all)) }
                     )
                     PackageCategory.entries.forEach { category ->
                         FilterChip(
@@ -126,7 +131,7 @@ fun PackagesScreen(
                             onClick = {
                                 selectedCategory = if (selectedCategory == category) null else category
                             },
-                            label = { Text(category.label) }
+                            label = { Text(category.localizedLabel()) }
                         )
                     }
                 }
@@ -135,7 +140,7 @@ fun PackagesScreen(
             if (installedPackages.isNotEmpty()) {
                 item(key = "header_installed") {
                     Text(
-                        text = "Installed (${installedPackages.size})",
+                        text = stringResource(R.string.packages_installed_header, installedPackages.size),
                         style = MaterialTheme.typography.labelLarge,
                         color = MaterialTheme.colorScheme.primary,
                         modifier = Modifier.padding(top = 4.dp)
@@ -157,7 +162,7 @@ fun PackagesScreen(
                 item(key = "header_available") {
                     Spacer(modifier = Modifier.height(4.dp))
                     Text(
-                        text = "Available (${availablePackages.size})",
+                        text = stringResource(R.string.packages_available_header, availablePackages.size),
                         style = MaterialTheme.typography.labelLarge,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
@@ -229,14 +234,15 @@ private fun PackageCard(
 
                 Column(modifier = Modifier.weight(1f)) {
                     Text(
-                        text = pkg.name,
+                        text = pkg.localizedName(),
                         style = MaterialTheme.typography.titleMedium,
                         color = MaterialTheme.colorScheme.onSurface
                     )
+                    val categoryLabel = pkg.category.localizedLabel()
                     val statusTag = if (pkg.isImplemented) {
-                        "${pkg.category.label} • v${pkg.version}"
+                        "$categoryLabel • v${pkg.version}"
                     } else {
-                        "${pkg.category.label} • Preview module"
+                        "$categoryLabel • ${stringResource(R.string.packages_preview_module)}"
                     }
                     Text(
                         text = statusTag,
@@ -254,7 +260,7 @@ private fun PackageCard(
             }
 
             Text(
-                text = pkg.description,
+                text = pkg.localizedDescription(),
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant
             )
@@ -270,11 +276,11 @@ private fun PackageCard(
                             contentColor = MaterialTheme.colorScheme.error
                         )
                     ) {
-                        Text("Uninstall")
+                        Text(stringResource(R.string.packages_uninstall))
                     }
                 } else {
                     Button(onClick = onInstall) {
-                        Text("Install")
+                        Text(stringResource(R.string.packages_install))
                     }
                 }
             }
