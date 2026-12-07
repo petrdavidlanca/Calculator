@@ -26,20 +26,20 @@ val hasReleaseSigning = releaseStoreFilePath != null &&
     releaseKeyAlias != null &&
     releaseKeyPassword != null
 
-// Google Play requires a unique non-"com.example.*" applicationId before uploading.
-// Override via -PappId=com.yourdomain.calculator or edit the default below before publishing.
+// Google Play requires a unique non-"com.example.*" applicationId (permanent once published).
+// Can still be overridden via -PappId=... if needed.
 val resolvedAppId = (project.findProperty("appId") as String?)
     ?.takeIf { it.isNotBlank() }
-    ?: "com.example.calculator"
+    ?: "io.github.petrdavidlanca.calculator"
 
 android {
     namespace = "com.example.calculator"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = resolvedAppId
         minSdk = 26
-        targetSdk = 35
+        targetSdk = 36
         versionCode = 1
         versionName = "1.0.0"
 

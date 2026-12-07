@@ -46,8 +46,8 @@ Includes full UI localization and **Android 13+ per-app language selection** (`l
 - **UI**: Jetpack Compose (BOM `2024.11.00`), Material 3
 - **Architecture**: Single-activity MVVM with unidirectional state (`StateFlow`), pure-Kotlin recursive-descent math engine (`MathExpressionParser`), and modular `CalculatorPackage` registry
 - **Build System**: Gradle `9.1.0`, Android Gradle Plugin `9.0.0`, Java 21
-- **Android SDK**: `minSdk = 26` (Android 8.0), `compileSdk = 35`, `targetSdk = 35`
-- **Release Optimization**: R8 code shrinking, resource shrinking, and Android App Bundle (`.aab`) splits by language, density, and ABI
+- **Android SDK**: `minSdk = 26` (Android 8.0), `compileSdk = 36`, `targetSdk = 36`
+- **Release Optimization**: R8 code shrinking, resource shrinking, HTTPS-only network security config, and Android App Bundle (`.aab`) splits by language, density, and ABI
 
 ---
 
@@ -85,20 +85,20 @@ On Windows PowerShell:
 
 Release builds enable R8 minification and resource shrinking.
 
-1. Set a unique application ID (either in `app/build.gradle.kts` or via `-PappId=com.yourdomain.calculator`).
-2. Provide your release keystore via a git-ignored `keystore.properties` file in the project root:
+1. Verify the application ID in `app/build.gradle.kts` (`io.github.petrdavidlanca.calculator` by default; override via `-PappId=...` if needed).
+2. Copy `keystore.properties.example` to `keystore.properties` (git-ignored) and fill in your upload keystore credentials:
    ```properties
-   storeFile=path/to/release.jks
+   storeFile=release-upload-key.jks
    storePassword=your_store_password
-   keyAlias=your_key_alias
+   keyAlias=upload
    keyPassword=your_key_password
    ```
    *(Alternatively, set `KEYSTORE_FILE`, `KEYSTORE_PASSWORD`, `KEY_ALIAS`, and `KEY_PASSWORD` environment variables.)*
 3. Build the signed Android App Bundle:
    ```bash
-   ./gradlew bundleRelease -PappId=com.yourdomain.calculator
+   ./gradlew bundleRelease
    ```
-   The `.aab` will be generated under `app/build/outputs/bundle/release/`.
+   The `.aab` will be generated under `app/build/outputs/bundle/release/`. See [PRIVACY_POLICY.md](PRIVACY_POLICY.md) for the Play Console privacy policy.
 
 ---
 
